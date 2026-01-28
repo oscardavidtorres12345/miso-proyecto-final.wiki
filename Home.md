@@ -26,7 +26,7 @@ Bienvenido a la Wiki del proyecto de **Transformación Digital de la Plataforma 
 ### 1. 📄 Documentación del Proyecto
 - [Acta de Constitución](./Acta-de-Constitucion)
 - [Acuerdos del Equipo](./Acuerdos-del-Equipo)
-- [Alcance](./Objetivos-y-Alcance)
+- [Alcance](./Alcance)
 - [Stakeholders](./Stakeholders)
 - [Cronograma y Milestones](./Cronograma)
 
