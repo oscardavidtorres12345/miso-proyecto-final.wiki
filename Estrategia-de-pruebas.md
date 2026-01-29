@@ -156,3 +156,6 @@ Referencia: [Certificación - Certified Developer Associate](https://aws.amazon.
 
 ## Distribución del esfuerzo
 
+<img width="1187" height="478" alt="Screenshot 2026-01-28 at 10 13 18 PM" src="https://github.com/user-attachments/assets/8c3fca3b-c1da-4dd2-a50b-58f57947c046" />
+
+
