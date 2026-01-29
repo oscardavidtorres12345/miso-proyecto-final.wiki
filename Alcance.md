@@ -1,7 +1,8 @@
 # EDT (Estructura de División del Trabajo)
 
 ## Árbol
-![EDT](https://github.com/user-attachments/assets/034d14b6-98f7-42d7-8cde-9dfba61faa6a)
+![EDT](https://github.com/user-attachments/assets/b10d1015-0dfa-4843-bba2-acf3654436d3)
+
 
 ## Tabla
 ### Transformación Digital de la Plataforma TravelHub
