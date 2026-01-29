@@ -118,23 +118,41 @@
 ## Modelo de datos
 
 ## Modelo de GUI
+Por definir cuando se llegue a la semana 4.
 
 # Contexto de la estrategia de pruebas
 ## Objetivos
+* Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas del sistema TravelHub, a través de pruebas de extremo a extremo automatizadas con la API de automatización escogida y con una estrategia de generación de datos a priori, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.
+* Realizar pruebas para los escenarios clave de las funcionalidades principales del sistema TravelHub, utilizando pruebas de extremo a extremo automatizadas con la API de automatización seleccionada. Estas pruebas deben incorporar estrategias de generación de datos (pseudoaleatoria y aleatoria) y contemplar validaciones de casos límite, fronteras y entradas maliciosas, dentro del presupuesto disponible y durante cada sprint, aplicando una estrategia de pruebas para robustecer la confiabilidad del sistema frente a comportamientos inesperados.
+* Reconocer que el sistema TravelHub mantiene una disponibilidad mínima del 99.95% mensual, en escenarios escogidos, mediante pruebas de monitoreo continuo con health checks automatizados cada 10 segundos, complementado con pruebas de carga sostenida que mantengan 150-200 TPM para detectar degradación gradual, memory leaks o fallos intermitentes, dentro del presupuesto disponible y durante cada sprint.
+* Simular la capacidad de recuperación y resiliencia del sistema mediante pruebas de picos que simulen incrementos súbitos de tráfico durante temporadas altas alcanzando hasta 800 TPM con 1000 usuarios concurrentes, pruebas de estrés que identifiquen el punto de quiebre del sistema sobrepasando su capacidad nominal, pruebas de capacidad para determinar los límites máximos de usuarios y transacciones soportadas, y pruebas de concurrencia que validen la integridad de datos bajo operaciones simultáneas, dentro del presupuesto disponible y durante cada sprint.
 
 ## Duración de la iteración de pruebas
+La iteración de pruebas se realizará dentro de cada sprint, asignando 1 día para construcción de artefactos de pruebas, 1 día para la ejecución de pruebas, junto con un reporte de estas y 1 día para la corrección de escenarios fallidos.
 
 ## Presupuesto de pruebas
 
-* Recursos humanos:
+* Recursos humanos: El equipo está compuesto por cuatro ingenieros automatizadores senior, cada uno con 8 horas disponibles para cada iteración, los cuales cuentan con conocimiento en realización de pruebas exploratorias manuales y automatizadas, además experiencia con pruebas automatizadas de extremo a extremo con herramientas como Playwright y Cypress, estas con diferentes estrategias de generación de datos (pool de datos a-priori, pool de datos pseudo-aleatorio y aleatorio). Además cuentan con experiencia en construcción y ejecución de pruebas de estrés, capacidad, carga, picos de estrés y concurrencia con JMeter. Los cuatro ingenieros tienen experiencia con lenguajes de programación como Javascript y Python, cuentan con conocimiento en manejo de terminales UNIX y tienen certificaciones de AWS Certified Developer - Associate, además de experiencia trabajando bajo metodologías ágiles.
+Referencia: [Habilidades para el ingeniero automatizador](https://recluit.com/habilidades-para-el-ingeniero-automatizador/)
+Referencia: [Certificación - Certified Developer Associate](https://aws.amazon.com/es/certification/certified-developer-associate/)
 
-* Recursos computacionales:
+* Recursos computacionales: Cada ingeniero automatizador senior, cuenta con su propio equipo de trabajo para la ejecución de pruebas, con las siguientes especificaciones:
+
+|Equipo|Sistema Operativo|Especificaciones|
+|---|---|---|
+|Ing. automatizador 1|MacOS Sequoia 15.0|RAM: 8GB, Procesador: Apple M1, SSD|
+|Ing. automatizador 2|MacOS Sequoia 15.1.1|RAM: 18GB, Procesador: Apple M3 Pro, SSD|
+|Ing. automatizador 3|MacOS Sequoia 15.1.1|RAM: 18GB, Procesador: Apple M1 Pro, SSD|
+|Ing. automatizador 4|||
 
 ## TNT (Tecnicas, niveles y tipos) de pruebas
 
 |Objetivo|Tipo|Nivel|Técnica|
 |---|---|---|---|
-|-|-|-|-|
+|Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas del sistema TravelHub, a través de pruebas de extremo a extremo automatizadas con la API de automatización escogida y con una estrategia de generación de datos a priori, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.|Funcionales|Sistema|APIs de automatización|
+|Realizar pruebas para los escenarios clave de las funcionalidades principales del sistema TravelHub, utilizando pruebas de extremo a extremo automatizadas con la API de automatización seleccionada. Estas pruebas deben incorporar estrategias de generación de datos (pseudoaleatoria y aleatoria) y contemplar validaciones de casos límite, fronteras y entradas maliciosas, dentro del presupuesto disponible y durante cada sprint, aplicando una estrategia de pruebas para robustecer la confiabilidad del sistema frente a comportamientos inesperados.|Funcionales|Sistema|APIs de Automatización|
+|Reconocer que el sistema TravelHub mantiene una disponibilidad mínima del 99.95% mensual, en escenarios escogidos, mediante pruebas de monitoreo continuo con health checks automatizados cada 10 segundos, complementado con pruebas de carga sostenida que mantengan 150-200 TPM para detectar degradación gradual, memory leaks o fallos intermitentes, dentro del presupuesto disponible y durante cada sprint.|-|-|-|
+|Simular la capacidad de recuperación y resiliencia del sistema mediante pruebas de picos que simulen incrementos súbitos de tráfico durante temporadas altas alcanzando hasta 800 TPM con 1000 usuarios concurrentes, pruebas de estrés que identifiquen el punto de quiebre del sistema sobrepasando su capacidad nominal, pruebas de capacidad para determinar los límites máximos de usuarios y transacciones soportadas, y pruebas de concurrencia que validen la integridad de datos bajo operaciones simultáneas, dentro del presupuesto disponible y durante cada sprint.|-|-|-|
 
 ## Distribución del esfuerzo
 
