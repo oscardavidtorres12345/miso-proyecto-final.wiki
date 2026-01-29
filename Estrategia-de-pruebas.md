@@ -1,6 +1,6 @@
 # Aplicación bajo pruebas
-* Nombre de la aplicación:
-* Versión:
+* Nombre de la aplicación: TravelHub
+* Versión: 1.0.0
 * Descripción:
 ## Funcionalidades: 
 
