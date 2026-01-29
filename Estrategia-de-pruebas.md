@@ -27,6 +27,89 @@
 
 
 ## Escenarios
+| Identificador Funcionalidad | Funcionalidad | Identificador Escenario | Escenario |
+|----------------------------|---------------|------------------------|-----------|
+| F001 | Autenticación de usuarios (web) | E001 | Usuario nuevo se registra exitosamente con datos válidos |
+| F001 | Autenticación de usuarios (web) | E002 | Usuario existente inicia sesión con credenciales correctas |
+| F001 | Autenticación de usuarios (web) | E003 | Sistema rechaza inicio de sesión con credenciales incorrectas |
+| F001 | Autenticación de usuarios (web) | E004 | Sistema valida formato de email y fortaleza de contraseña en registro |
+| F001 | Autenticación de usuarios (web) | E005 | Sesión expira automáticamente después del tiempo de inactividad |
+| F002 | Búsqueda rápida de hospedajes (web) | E006 | Búsqueda por ciudad y fechas retorna resultados en menos de 800ms |
+| F002 | Búsqueda rápida de hospedajes (web) | E007 | Filtros combinados (precio, amenidades, capacidad) funcionan correctamente |
+| F002 | Búsqueda rápida de hospedajes (web) | E008 | Sistema maneja búsquedas sin resultados de forma adecuada |
+| F002 | Búsqueda rápida de hospedajes (web) | E009 | Búsqueda con fechas inválidas muestra mensaje de error apropiado |
+| F002 | Búsqueda rápida de hospedajes (web) | E010 | Sistema mantiene rendimiento bajo carga de múltiples búsquedas simultáneas |
+| F003 | Gestión de reserva y carrito de compra (web) | E011 | Usuario agrega hospedaje al carrito y se genera hold de 15 minutos |
+| F003 | Gestión de reserva y carrito de compra (web) | E012 | Sistema calcula correctamente tarifa total con impuestos y descuentos |
+| F003 | Gestión de reserva y carrito de compra (web) | E013 | On hold expira después de 15 minutos y libera la habitación |
+| F003 | Gestión de reserva y carrito de compra (web) | E014 | Usuario puede modificar fechas o capacidad antes de confirmar |
+| F003 | Gestión de reserva y carrito de compra (web) | E015 | Sistema previene overbooking cuando dos usuarios intentan reservar simultáneamente |
+| F004 | Servicio de pagos (web) | E016 | Pago exitoso procesa transacción y confirma reserva |
+| F004 | Servicio de pagos (web) | E017 | Sistema rechaza tarjeta con fondos insuficientes apropiadamente |
+| F004 | Servicio de pagos (web) | E018 | Tokenización protege datos de tarjeta (nunca se almacenan en texto plano) |
+| F004 | Servicio de pagos (web) | E019 | Sistema detecta y bloquea transacciones duplicadas/fraudulentas |
+| F004 | Servicio de pagos (web) | E020 | Fallo en proveedor de pago no afecta búsquedas ni otras funcionalidades |
+| F005 | Sincronización continua de inventarios (web) | E021 | Actualización de disponibilidad desde PMS se refleja en menos de 2 minutos |
+| F005 | Sincronización continua de inventarios (web) | E022 | Sistema maneja correctamente conflictos de sincronización simultánea |
+| F005 | Sincronización continua de inventarios (web) | E023 | Conversión automática de tarifas en múltiples monedas funciona correctamente |
+| F005 | Sincronización continua de inventarios (web) | E024 | Fallo en webhook de un hotel no afecta sincronización de otros hoteles |
+| F005 | Sincronización continua de inventarios (web) | E025 | Sistema registra y notifica discrepancias de inventario detectadas |
+| F006 | Autenticación de usuarios (móvil) | E026 | Usuario inicia sesión en app móvil y sesión persiste entre cierres de app |
+| F006 | Autenticación de usuarios (móvil) | E027 | Logout cierra sesión de forma segura y limpia datos locales |
+| F006 | Autenticación de usuarios (móvil) | E028 | App maneja correctamente pérdida de conexión durante autenticación |
+| F007 | Búsqueda de hospedajes (móvil) | E029 | Búsqueda online retorna resultados con filtros aplicados correctamente |
+| F007 | Búsqueda de hospedajes (móvil) | E030 | Modo offline permite búsqueda en caché sincronizado previamente |
+| F007 | Búsqueda de hospedajes (móvil) | E031 | Resultados se actualizan automáticamente al recuperar conexión |
+| F007 | Búsqueda de hospedajes (móvil) | E032 | Imágenes de propiedades cargan progresivamente sin bloquear interfaz |
+| F008 | Gestión de reservas (móvil) | E033 | Usuario visualiza todas sus reservas activas y pasadas |
+| F008 | Gestión de reservas (móvil) | E034 | Modificación de fecha de reserva procesa correctamente con nueva tarifa |
+| F008 | Gestión de reservas (móvil) | E035 | Cancelación aplica política correcta y procesa reembolso |
+| F008 | Gestión de reservas (móvil) | E036 | Cambios se sincronizan inmediatamente con versión web |
+| F009 | Check-in con código QR (móvil) | E037 | Escaneo exitoso de código QR válido completa check-in |
+| F009 | Check-in con código QR (móvil) | E038 | Sistema valida que el check-in se realiza en fechas correctas de reserva |
+| F009 | Check-in con código QR (móvil) | E039 | Código QR inválido o expirado muestra mensaje de error apropiado |
+| F009 | Check-in con código QR (móvil) | E040 | Check-in actualiza estado de reserva en tiempo real |
+| F009 | Check-in con código QR (móvil) | E041 | Sistema funciona offline y sincroniza cuando recupera conexión |
+| F010 | Notificaciones push inteligentes (móvil) | E042 | Usuario recibe notificación de confirmación inmediatamente después de reservar |
+| F010 | Notificaciones push inteligentes (móvil) | E043 | Recordatorio se envía 24 horas antes de check-in |
+| F010 | Notificaciones push inteligentes (móvil) | E044 | Usuario recibe alerta cuando hotel modifica o rechaza reserva |
+| F010 | Notificaciones push inteligentes (móvil) | E045 | Sistema respeta preferencias de notificaciones del usuario |
+| F010 | Notificaciones push inteligentes (móvil) | E046 | Notificaciones incluyen deep links que abren la reserva correspondiente |
+| F011 | Autenticación de usuarios (portal) | E047 | Hotel inicia sesión con credenciales y MFA obligatorio |
+| F011 | Autenticación de usuarios (portal) | E048 | Sistema valida segundo factor (código SMS/app autenticador) |
+| F011 | Autenticación de usuarios (portal) | E049 | Múltiples intentos fallidos bloquean cuenta temporalmente |
+| F011 | Autenticación de usuarios (portal) | E050 | Roles diferentes (administrador, recepcionista) tienen permisos apropiados |
+| F011 | Autenticación de usuarios (portal) | E051 | Sesión expira y requiere re-autenticación después de período de inactividad |
+| F012 | Gestión de cambios (portal) | E052 | Hotel confirma reserva pendiente y sistema notifica al viajero |
+| F012 | Gestión de cambios (portal) | E053 | Hotel rechaza reserva con razón válida y sistema procesa reembolso |
+| F012 | Gestión de cambios (portal) | E054 | Modificación de fecha aplica políticas y recalcula tarifa automáticamente |
+| F012 | Gestión de cambios (portal) | E055 | Cancelación iniciada por hotel aplica penalizaciones según términos |
+| F012 | Gestión de cambios (portal) | E056 | Todos los cambios quedan registrados en historial auditable con timestamp |
+| F013 | Dashboard ejecutivo de reservas (portal) | E057 | Dashboard carga todas las reservas del hotel con filtros funcionales |
+| F013 | Dashboard ejecutivo de reservas (portal) | E058 | Búsqueda por nombre de huésped, fecha o ID retorna resultados correctos |
+| F013 | Dashboard ejecutivo de reservas (portal) | E059 | Vista se actualiza en tiempo real cuando llegan nuevas reservas |
+| F013 | Dashboard ejecutivo de reservas (portal) | E060 | Exportación de datos a Excel/PDF genera archivo correctamente |
+| F013 | Dashboard ejecutivo de reservas (portal) | E061 | Dashboard mantiene rendimiento con más de 1000 reservas |
+| F014 | Reporte de ocupación e ingresos (portal) | E062 | Reporte mensual calcula ocupación y ingresos totales correctamente |
+| F014 | Reporte de ocupación e ingresos (portal) | E063 | Gráficos visualizan tendencias de ocupación por día/semana/mes |
+| F014 | Reporte de ocupación e ingresos (portal) | E064 | Comparación con períodos anteriores muestra variación porcentual |
+| F014 | Reporte de ocupación e ingresos (portal) | E065 | Filtros por tipo de habitación o rango de fechas funcionan correctamente |
+| F014 | Reporte de ocupación e ingresos (portal) | E066 | Exportación genera reporte profesional en PDF con branding del hotel |
+| F015 | Gestión de políticas y términos (portal) | E067 | Hotel crea nueva política de cancelación con reglas específicas |
+| F015 | Gestión de políticas y términos (portal) | E068 | Modificación de política se aplica solo a reservas futuras |
+| F015 | Gestión de políticas y términos (portal) | E069 | Términos y condiciones se actualizan y viajeros ven versión vigente |
+| F015 | Gestión de políticas y términos (portal) | E070 | Requisitos especiales (depósito, documentación) se configuran por propiedad |
+| F015 | Gestión de políticas y términos (portal) | E071 | Sistema valida que políticas cumplan con regulaciones locales |
+| F016 | Visualización de feedback clientes (portal) | E072 | Hotel visualiza todas las reseñas y ratings recibidos |
+| F016 | Visualización de feedback clientes (portal) | E073 | Filtros por calificación o fecha funcionan correctamente |
+| F016 | Visualización de feedback clientes (portal) | E074 | Sistema calcula y muestra rating promedio actualizado |
+| F016 | Visualización de feedback clientes (portal) | E075 | Hotel puede responder a reseñas y respuesta se publica |
+| F016 | Visualización de feedback clientes (portal) | E076 | Métricas de satisfacción se visualizan en gráficos de tendencia |
+| F017 | Gestión de comisiones y facturación (portal) | E077 | Sistema calcula comisiones correctamente según porcentaje configurado |
+| F017 | Gestión de comisiones y facturación (portal) | E078 | Factura se genera automáticamente con todos los detalles de transacciones |
+| F017 | Gestión de comisiones y facturación (portal) | E079 | Reporte de comisiones pendientes muestra montos adeudados a agencias |
+| F017 | Gestión de comisiones y facturación (portal) | E080 | Reconciliación de pagos actualiza estados de facturas correctamente |
+| F017 | Gestión de comisiones y facturación (portal) | E081 | Exportación de facturas en formato requerido por regulaciones fiscales locales |
 
 ## Arquitectura
 
