@@ -128,7 +128,7 @@ Por definir cuando se llegue a la semana 4.
 * Imitar la capacidad de recuperación y resiliencia del sistema TravelHub mediante pruebas de picos que simulen incrementos súbitos de tráfico durante temporadas altas alcanzando hasta 800 TPM con 1000 usuarios concurrentes, pruebas de estrés que identifiquen el punto de quiebre del sistema sobrepasando su capacidad nominal, pruebas de capacidad para determinar los límites máximos de usuarios y transacciones soportadas, y pruebas de concurrencia que validen la integridad de datos bajo operaciones simultáneas, dentro del presupuesto disponible y durante cada sprint.
 
 ## Duración de la iteración de pruebas
-La iteración de pruebas se realizará dentro de cada sprint, asignando 1 día para construcción de artefactos de pruebas, 1 día para la ejecución de pruebas, junto con un reporte de estas y 1 día para la corrección de escenarios fallidos.
+La iteración de pruebas se realizará dentro de cada sprint, asignando 1 día para construcción de artefactos de pruebas (funcionales y no funcionales), 1 día para la ejecución de pruebas, junto con un reporte de estas y 1 día para la corrección de escenarios fallidos.
 
 ## Presupuesto de pruebas
 
