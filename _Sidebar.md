@@ -2,5 +2,5 @@
 ## [Home](./)
 ## [Alcance](./Alcance)
 ## [Objetivos, restricciones y requisitos de calidad](./Objetivos-y-Restricciones)
-## [Estrategia de pruebas](url)
+## [Estrategia de pruebas](./Estrategia-de-pruebas)
 
