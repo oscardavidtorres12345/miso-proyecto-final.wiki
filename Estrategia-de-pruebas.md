@@ -155,7 +155,7 @@ Referencia: [Certificación - Certified Developer Associate](https://aws.amazon.
 |Imitar la capacidad de recuperación y resiliencia del sistema TravelHub mediante pruebas de picos que simulen incrementos súbitos de tráfico durante temporadas altas alcanzando hasta 800 TPM con 1000 usuarios concurrentes, pruebas de estrés que identifiquen el punto de quiebre del sistema sobrepasando su capacidad nominal, pruebas de capacidad para determinar los límites máximos de usuarios y transacciones soportadas, y pruebas de concurrencia que validen la integridad de datos bajo operaciones simultáneas, dentro del presupuesto disponible y durante cada sprint.|No funcionales|Sistema|APIs de Automatización (JMeter)|
 
 ## Distribución del esfuerzo
+<img width="1185" height="573" alt="Screenshot 2026-01-29 at 6 16 02 PM" src="https://github.com/user-attachments/assets/96721008-0a12-4e66-a032-641443363591" />
 
-<img width="1187" height="478" alt="Screenshot 2026-01-28 at 10 13 18 PM" src="https://github.com/user-attachments/assets/8c3fca3b-c1da-4dd2-a50b-58f57947c046" />
 
 
