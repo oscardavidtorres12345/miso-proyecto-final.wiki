@@ -140,10 +140,10 @@ Referencia: [Certificación - Certified Developer Associate](https://aws.amazon.
 
 |Equipo|Sistema Operativo|Especificaciones|
 |---|---|---|
-|Ing. automatizador 1|MacOS Sequoia 15.0|RAM: 8GB, Procesador: Apple M1, SSD|
-|Ing. automatizador 2|MacOS Sequoia 15.1.1|RAM: 18GB, Procesador: Apple M3 Pro, SSD|
-|Ing. automatizador 3|MacOS Sequoia 15.1.1|RAM: 18GB, Procesador: Apple M1 Pro, SSD|
-|Ing. automatizador 4|||
+|Ing. automatizador 1|MacOS Tahoe 26.2|RAM: 8GB, Procesador: Apple M1, SSD|
+|Ing. automatizador 2|MacOS Tahoe 26.2|RAM: 18GB, Procesador: Apple M3 Pro, SSD|
+|Ing. automatizador 3|MacOS Tahoe 26.2|RAM: 18GB, Procesador: Apple M1 Pro, SSD|
+|Ing. automatizador 4|MacOS Tahoe 26.2|RAM: 48GB, Procesador: Apple M4 Pro, SSD|
 
 ## TNT (Tecnicas, niveles y tipos) de pruebas
 
