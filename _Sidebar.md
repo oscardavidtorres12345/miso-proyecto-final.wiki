@@ -1,6 +1,7 @@
 # Indice
 ## [Home](./)
 ## [Alcance](./Alcance)
-## [Objetivos, restricciones y requisitos de calidad](./Objetivos-y-Restricciones)
+## [Objetivos y restricciones](./Objetivos-y-Restricciones)
+## [Requisitos de calidad](./Requisitos-de-Calidad-e-Historias-de-Arquitectura)
 ## [Estrategia de pruebas](./Estrategia-de-pruebas)
 
