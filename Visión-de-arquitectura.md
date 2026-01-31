@@ -123,3 +123,8 @@ Capacidad del Equipo: 96 horas-hombre semanales.
 Presupuesto Total de Esfuerzo (Fase 2): 768 horas-hombre (8 semanas).
 
 El uso de las horas de los sábados se reservará estratégicamente para actividades de integración de sistema y resolución de deuda técnica, minimizando bloqueos durante la semana laboral.
+
+# Modelo de contexto
+# Modelo de dominio
+# Modelo de componentes
+# Modelo de despliegue
