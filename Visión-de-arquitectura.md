@@ -88,9 +88,38 @@ Pérdida de confianza de viajeros, hoteles y agencias asociadas, deterioro de la
 
 # Descripción de esfuerzo estimado y plan de trabajo
 
-Sprint 1: Core Services (Identity & Catalog)
+**Sprint 1: Core Services (Identity & Catalog)**
 * Implementar Identity Service (JWT, Roles) para seguridad.
 * Implementar Catalog Service + Base de datos de Lectura (Elastic/Mongo).
 
-Sprint 2: Transactional Core (Inventory & Booking)
-• Implementar Inventory Service (Lógica de cupos).• Implementar Booking Service (Máquina de estados de reserva y Carrito).• Entregable: Crear una reserva y descontar inventario.Semana 13: Pagos y Eventos• Implementar Payment Service (Integración Mock de Stripe/PayPal).• Configurar el Message Broker para comunicación asíncrona.Semana 14: Frontends (Web & Mobile)• Ensamblar las UI con los endpoints del API Gateway.• Implementar el flujo de "Checkout" y "Mis Reservas".Semana 15: Pruebas de Carga y Resiliencia• Simular caída de una región (Chaos Engineering básico).• Verificar que el RTO < 15 min se cumpla.Semana 16: Estabilización y Demo Final• Congelación de código.• Preparación demostración final a stakeholders 
+**Sprint 2: Transactional Core (Inventory & Booking)**
+* Implementar Inventory Service (Lógica de cupos).
+* Implementar Booking Service (Máquina de estados de reserva y Carrito).
+
+**Sprint 3: Pagos y Eventos**
+* Implementar Payment Service (Integración Mock de Stripe/PayPal).
+* Configurar el Message Broker para comunicación asíncrona.
+
+**Frontends (Web & Mobile)**
+
+* Ensamblar las UI con los endpoints del API Gateway.
+* Implementar el flujo de "Checkout" y "Mis Reservas".
+
+**Pruebas de Carga y Resiliencia**
+* Simular caída de una región (Chaos Engineering básico).
+* Verificar que el RTO < 15 min se cumpla.
+
+**Sprint 4: Estabilización y Demo Final**
+* Congelación de código.
+* Preparación demostración final a stakeholders 
+
+**Capacidad Operativa del Equipo**
+Para la ejecución de la Fase 2, se cuenta con un equipo de 4 ingenieros con una dedicación parcial distribuida para maximizar la coincidencia en sesiones de integración.
+
+Disponibilidad Individual: 24 horas/semana (20 horas L-V + 4 horas Sábados).
+
+Capacidad del Equipo: 96 horas-hombre semanales.
+
+Presupuesto Total de Esfuerzo (Fase 2): 768 horas-hombre (8 semanas).
+
+El uso de las horas de los sábados se reservará estratégicamente para actividades de integración de sistema y resolución de deuda técnica, minimizando bloqueos durante la semana laboral.
