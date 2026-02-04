@@ -75,7 +75,7 @@
 | **Fuente** | **Estímulo** | **Artefacto** | **Ambiente** |
 | Atacante intentando realizar múltiples reservas con tarjetas de crédito robadas | 15 intentos de pago en 2 minutos desde misma IP con diferentes tarjetas | Sistema de detección de fraude | Operación normal |
 | **Respuesta** | **Medida de la Respuesta** |
-| El sistema detecta el patrón anómalo (velocidad sospechosa), bloquea temporalmente la IP, requiere validación 3D Secure, registra el evento en logs de auditoría y genera alerta al equipo de seguridad | La detección y bloqueo deben ejecutarse en menos de 2 segundos desde el segundo intento sospechoso |
+| El sistema detecta el patrón anómalo (velocidad sospechosa), bloquea temporalmente la IP, registra el evento en logs de auditoría y genera alerta al equipo de seguridad | La detección y bloqueo deben ejecutarse en menos de 2 segundos desde el segundo intento sospechoso |
 
 #### Escenario 8: Acceso No Autorizado a Datos de Clientes
 
@@ -102,6 +102,6 @@
 
 **HA006:** **Como** líder del equipo de desarrollo, **cuando** despliego una nueva versión del servicio de reservas, **dado que** el sistema opera en horario de alta demanda, **quiero que** el sistema ejecute despliegue blue-green o canary manteniendo versión anterior activa mientras valida la nueva con 5-10% de tráfico, **para** innovar continuamente sin afectar experiencia de usuarios activos, **esto debe suceder** sin downtime y con rollback automático en menos de 5 minutos si se detectan errores.
 
-**HA007:** **Como** responsable de seguridad y cumplimiento, **cuando** un atacante intenta realizar 15 pagos en 2 minutos desde la misma IP con diferentes tarjetas, **dado que** el sistema de detección de anomalías opera normalmente, **quiero que** el sistema detecte el patrón anómalo, bloquee temporalmente la IP, requiera validación 3D Secure, registre el evento y genere alerta al equipo de seguridad, **para** proteger a la empresa de pérdidas por fraude y mantener cumplimiento PCI-DSS, **esto debe suceder** en menos de 2 segundos desde el segundo intento sospechoso.
+**HA007:** **Como** responsable de seguridad y cumplimiento, **cuando** un atacante intenta realizar 15 pagos en 2 minutos desde la misma IP con diferentes tarjetas, **dado que** el sistema de detección de anomalías opera normalmente, **quiero que** el sistema detecte el patrón anómalo, bloquee temporalmente la IP, registre el evento y genere alerta al equipo de seguridad, **para** proteger a la empresa de pérdidas por fraude y mantener cumplimiento PCI-DSS, **esto debe suceder** en menos de 2 segundos desde el segundo intento sospechoso.
 
 **HA008:** **Como** director de cumplimiento regulatorio, **cuando** un empleado de Colombia intenta acceder a datos personales de clientes de Argentina, **dado que** el sistema opera normalmente con políticas RBAC configuradas, **quiero que** el sistema valide permisos basados en roles, rechace la consulta y registre el intento con timestamp, usuario, IP y tipo de información solicitada, **para** cumplir con regulaciones GDPR y LGPD evitando multas y daño reputacional, **esto debe suceder** con rechazo inmediato (menos de 100ms) y alerta si hay 3 o más intentos en 1 hora.
