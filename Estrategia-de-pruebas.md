@@ -8,132 +8,158 @@
 |Identificador|Funcionalidad|Descripción|
 |---|---|---|
 |F001|Autenticación de usuarios (web)|Sistema de login y registro para viajeros en la plataforma web con validación de credenciales y gestión de sesiones.|
-|F002|Busqueda rapida de hospedajes (web)|Motor de búsqueda que permite filtrar hospedajes por ubicación, fechas, capacidad, amenidades y rango de precio con resultados en menos de 800ms.|
-|F003|Gestión de reserva y carrito de compra (web)| Sistema de carrito provisional con hold de 15 minutos que permite crear, modificar y confirmar reservas con cálculo automático de tarifas e impuestos.|
-|F004|Servicio de pagos (web)|Procesamiento seguro de pagos a través de múltiples proveedores (Stripe, Mercado Pago, PayPal) con tokenización y cumplimiento PCI-DSS 3.2.1.|
-|F005|Sincronización continua de inventarios (web)|Integración en tiempo real con sistemas PMS de hoteles mediante webhooks para actualizar disponibilidad cada 2 minutos máximo.|
-|F006|Autenticación de usuarios (móvil)|Sistema de login y registro para viajeros en aplicaciones móviles iOS/Android con gestión de sesiones persistentes.|
-|F007|Busqueda de hospedajes (móvil)|Funcionalidad de búsqueda con filtros en aplicación móvil, incluyendo modo offline con caché sincronizado.|
-|F008|Gestión de reservas (móvil)|Visualización y administración de reservas desde la app móvil con opciones para modificar o cancelar.|
-|F009|Check-in con código QR (móvil)|Sistema de check-in digital mediante escaneo de código QR para acceso sin contacto al hospedaje.|
-|F010|Notificaciones push inteligentes (móvil)|Sistema de alertas en tiempo real para confirmaciones, cambios de estado, recordatorios y promociones relevantes.|
-|F011|Autenticación de usuarios (portal)|Sistema de login seguro con autenticación multifactor (MFA) para hoteles y personal administrativo.|
-|F012|Gestión de cambios (portal)|Herramienta para que hoteles procesen modificaciones de reservas, cambios de fecha y cancelaciones con aplicación automática de políticas.|
-|F013|Dashboard ejecutivo de reservas (portal)|Panel de control con visualización consolidada de reservas, filtros avanzados y búsqueda para gestión hotelera.|
-|F014|Reporte de ocupación e ingresos (portal)|Generación automática de reportes detallados de ocupación, ingresos y métricas de desempeño exportables en PDF/Excel.|
-|F015|Gestión de politicas y términos (portal)|Administración de políticas de cancelación, términos y condiciones, y requisitos especiales por propiedad.|
-|F016|Visualización de feedback clientes (portal)|Sistema integrado para que hoteles visualicen reseñas, ratings y comentarios de huéspedes.|
-|F017|Gestión de comisiones y facturación (portal)| Cálculo automático de comisiones para agencias, reconciliación de pagos y generación de facturas.|
-
+|F002|Busqueda de hospedajes (web)|Motor de búsqueda que permite filtrar hospedajes por ubicación, fechas, capacidad, amenidades y rango de precio.|
+|F003|Consulta de reservas de usuario (web)|Sección en donde el usuario puede ver sus reservas pasadas y futuras.|
+|F004|Visualización de detalles de propiedad (web)|Detalle de una propiedad a alquilar o rentar.|
+|F005|Carrito provisional con hold temporal (web)|Reserva temporal de 15 minutos hasta que se complete el pago.|
+|F006|Calculo automatico de tarifa total (web)|Detalle de costo final de una reserva, incluyendo impuestos y descuentos.|
+|F007|Confirmación de reserva por mail (web)|Cuando el usuario ha completado una reserva, debe llegar un correo de confirmación con detalles de esta.|
+|F008|Integración con proveedor de pagos (web)|La transacción del pago de la reserva será a través de un proveedor o tercero.|
+|F009|Cancelación con reembolso automatico (web)|El usuario desea cancelar su reserva de acuerdo a las politicas del hotel y el proceso de reembolso del dinero debe ser automatico.|
+|F010|Autenticación de usuarios en el portal (portal)|Sistema de login y registro para hoteles en el portal web con validación de credenciales y gestión de sesiones.|
+|F011|Dashboard ejecutivo de reservas (portal)|Visibilidad del estado del hotel en cuando a reservas.|
+|F012|Reporte de ingresos por mes (portal)|Ingresos visualizados en graficos y tablas para descargar.|
+|F013|Gestión de tarifas (portal)|Creación, edición y aplicación de descuestos en las tarifas del hotel.|
+|F014|Detalle de reserva con confirmación o rechazo (portal)|Visualización del detalle de una reserva para que el hotel pueda confirmar o rechazar.|
+|F015|Autenticación de usuarios móvil (móvil)|Sistema de login para viajeros en la aplicación móvil con validación de credenciales y gestión de sesiones.|
+|F016|Busqueda de hospedaje (móvil)|El usuario puede buscar hospedajes a traves de la aplicación móvil, aplicando filtros como ubicación, fechas y amenidades.|
+|F017|Gestión de reservas desde móvil (móvil)|Crear, consultar y modificar las reservas del usuario.|
+|F018|Check-in con código QR (móvil)|Hacer check-in en un hospedaje a traves de un código QR o botón en la aplicación móvil.|
+|F019|Notificaciones push inteligentes (móvil)|Al haber cambios en el estado de una reserva el usuario recibe notificaciones en su telefono de estos.|
+|F020|Conversión automatica multi-moneda (web)|Visualizar precios en la moneda local o seleccionada en medio de una reserva.|
+|F021|Visualización integrada de feedback de clientes (portal)|Visualizar las reseñas, calificaciones y comentarios de los huespedes sobre una propiedad.|
+|F022|Autoescalado automatico ante incrementos subitos del trafico (arquitectura)|Funcionalidad escogida para soportar la escalabilidad del sistema.|
+|F023|Mantener performance de búsqueda con crecimiento del catalogo (arquitectura)|Funcionalidad escogida para soportar la escalabilidad del sistema.|
+|F024|Detección y bloqueo de fraude en tiempo real (arquitectura)|Funcionalidad escogida para soportar la seguridad del sistema.|
+|F025|Control de acceso basado en roles para protección de datos (arquitectura)|Funcionalidad escogida para soportar la seguridad del sistema.|
 
 ## Escenarios
-| Identificador Funcionalidad | Funcionalidad | Identificador Escenario | Escenario |
-|----------------------------|---------------|------------------------|-----------|
-| F001 | Autenticación de usuarios (web) | E001 | Usuario nuevo se registra exitosamente con datos válidos |
-| F001 | Autenticación de usuarios (web) | E002 | Usuario existente inicia sesión con credenciales correctas |
-| F001 | Autenticación de usuarios (web) | E003 | Sistema rechaza inicio de sesión con credenciales incorrectas |
-| F001 | Autenticación de usuarios (web) | E004 | Sistema valida formato de email y fortaleza de contraseña en registro |
-| F001 | Autenticación de usuarios (web) | E005 | Sesión expira automáticamente después del tiempo de inactividad |
-| F002 | Búsqueda rápida de hospedajes (web) | E006 | Búsqueda por ciudad y fechas retorna resultados en menos de 800ms |
-| F002 | Búsqueda rápida de hospedajes (web) | E007 | Filtros combinados (precio, amenidades, capacidad) funcionan correctamente |
-| F002 | Búsqueda rápida de hospedajes (web) | E008 | Sistema maneja búsquedas sin resultados de forma adecuada |
-| F002 | Búsqueda rápida de hospedajes (web) | E009 | Búsqueda con fechas inválidas muestra mensaje de error apropiado |
-| F002 | Búsqueda rápida de hospedajes (web) | E010 | Sistema mantiene rendimiento bajo carga de múltiples búsquedas simultáneas |
-| F003 | Gestión de reserva y carrito de compra (web) | E011 | Usuario agrega hospedaje al carrito y se genera hold de 15 minutos |
-| F003 | Gestión de reserva y carrito de compra (web) | E012 | Sistema calcula correctamente tarifa total con impuestos y descuentos |
-| F003 | Gestión de reserva y carrito de compra (web) | E013 | On hold expira después de 15 minutos y libera la habitación |
-| F003 | Gestión de reserva y carrito de compra (web) | E014 | Usuario puede modificar fechas o capacidad antes de confirmar |
-| F003 | Gestión de reserva y carrito de compra (web) | E015 | Sistema previene overbooking cuando dos usuarios intentan reservar simultáneamente |
-| F004 | Servicio de pagos (web) | E016 | Pago exitoso procesa transacción y confirma reserva |
-| F004 | Servicio de pagos (web) | E017 | Sistema rechaza tarjeta con fondos insuficientes apropiadamente |
-| F004 | Servicio de pagos (web) | E018 | Tokenización protege datos de tarjeta (nunca se almacenan en texto plano) |
-| F004 | Servicio de pagos (web) | E019 | Sistema detecta y bloquea transacciones duplicadas/fraudulentas |
-| F004 | Servicio de pagos (web) | E020 | Fallo en proveedor de pago no afecta búsquedas ni otras funcionalidades |
-| F005 | Sincronización continua de inventarios (web) | E021 | Actualización de disponibilidad desde PMS se refleja en menos de 2 minutos |
-| F005 | Sincronización continua de inventarios (web) | E022 | Sistema maneja correctamente conflictos de sincronización simultánea |
-| F005 | Sincronización continua de inventarios (web) | E023 | Conversión automática de tarifas en múltiples monedas funciona correctamente |
-| F005 | Sincronización continua de inventarios (web) | E024 | Fallo en webhook de un hotel no afecta sincronización de otros hoteles |
-| F005 | Sincronización continua de inventarios (web) | E025 | Sistema registra y notifica discrepancias de inventario detectadas |
-| F006 | Autenticación de usuarios (móvil) | E026 | Usuario inicia sesión en app móvil y sesión persiste entre cierres de app |
-| F006 | Autenticación de usuarios (móvil) | E027 | Logout cierra sesión de forma segura y limpia datos locales |
-| F006 | Autenticación de usuarios (móvil) | E028 | App maneja correctamente pérdida de conexión durante autenticación |
-| F007 | Búsqueda de hospedajes (móvil) | E029 | Búsqueda online retorna resultados con filtros aplicados correctamente |
-| F007 | Búsqueda de hospedajes (móvil) | E030 | Modo offline permite búsqueda en caché sincronizado previamente |
-| F007 | Búsqueda de hospedajes (móvil) | E031 | Resultados se actualizan automáticamente al recuperar conexión |
-| F007 | Búsqueda de hospedajes (móvil) | E032 | Imágenes de propiedades cargan progresivamente sin bloquear interfaz |
-| F008 | Gestión de reservas (móvil) | E033 | Usuario visualiza todas sus reservas activas y pasadas |
-| F008 | Gestión de reservas (móvil) | E034 | Modificación de fecha de reserva procesa correctamente con nueva tarifa |
-| F008 | Gestión de reservas (móvil) | E035 | Cancelación aplica política correcta y procesa reembolso |
-| F008 | Gestión de reservas (móvil) | E036 | Cambios se sincronizan inmediatamente con versión web |
-| F009 | Check-in con código QR (móvil) | E037 | Escaneo exitoso de código QR válido completa check-in |
-| F009 | Check-in con código QR (móvil) | E038 | Sistema valida que el check-in se realiza en fechas correctas de reserva |
-| F009 | Check-in con código QR (móvil) | E039 | Código QR inválido o expirado muestra mensaje de error apropiado |
-| F009 | Check-in con código QR (móvil) | E040 | Check-in actualiza estado de reserva en tiempo real |
-| F009 | Check-in con código QR (móvil) | E041 | Sistema funciona offline y sincroniza cuando recupera conexión |
-| F010 | Notificaciones push inteligentes (móvil) | E042 | Usuario recibe notificación de confirmación inmediatamente después de reservar |
-| F010 | Notificaciones push inteligentes (móvil) | E043 | Recordatorio se envía 24 horas antes de check-in |
-| F010 | Notificaciones push inteligentes (móvil) | E044 | Usuario recibe alerta cuando hotel modifica o rechaza reserva |
-| F010 | Notificaciones push inteligentes (móvil) | E045 | Sistema respeta preferencias de notificaciones del usuario |
-| F010 | Notificaciones push inteligentes (móvil) | E046 | Notificaciones incluyen deep links que abren la reserva correspondiente |
-| F011 | Autenticación de usuarios (portal) | E047 | Hotel inicia sesión con credenciales y MFA obligatorio |
-| F011 | Autenticación de usuarios (portal) | E048 | Sistema valida segundo factor (código SMS/app autenticador) |
-| F011 | Autenticación de usuarios (portal) | E049 | Múltiples intentos fallidos bloquean cuenta temporalmente |
-| F011 | Autenticación de usuarios (portal) | E050 | Roles diferentes (administrador, recepcionista) tienen permisos apropiados |
-| F011 | Autenticación de usuarios (portal) | E051 | Sesión expira y requiere re-autenticación después de período de inactividad |
-| F012 | Gestión de cambios (portal) | E052 | Hotel confirma reserva pendiente y sistema notifica al viajero |
-| F012 | Gestión de cambios (portal) | E053 | Hotel rechaza reserva con razón válida y sistema procesa reembolso |
-| F012 | Gestión de cambios (portal) | E054 | Modificación de fecha aplica políticas y recalcula tarifa automáticamente |
-| F012 | Gestión de cambios (portal) | E055 | Cancelación iniciada por hotel aplica penalizaciones según términos |
-| F012 | Gestión de cambios (portal) | E056 | Todos los cambios quedan registrados en historial auditable con timestamp |
-| F013 | Dashboard ejecutivo de reservas (portal) | E057 | Dashboard carga todas las reservas del hotel con filtros funcionales |
-| F013 | Dashboard ejecutivo de reservas (portal) | E058 | Búsqueda por nombre de huésped, fecha o ID retorna resultados correctos |
-| F013 | Dashboard ejecutivo de reservas (portal) | E059 | Vista se actualiza en tiempo real cuando llegan nuevas reservas |
-| F013 | Dashboard ejecutivo de reservas (portal) | E060 | Exportación de datos a Excel/PDF genera archivo correctamente |
-| F013 | Dashboard ejecutivo de reservas (portal) | E061 | Dashboard mantiene rendimiento con más de 1000 reservas |
-| F014 | Reporte de ocupación e ingresos (portal) | E062 | Reporte mensual calcula ocupación y ingresos totales correctamente |
-| F014 | Reporte de ocupación e ingresos (portal) | E063 | Gráficos visualizan tendencias de ocupación por día/semana/mes |
-| F014 | Reporte de ocupación e ingresos (portal) | E064 | Comparación con períodos anteriores muestra variación porcentual |
-| F014 | Reporte de ocupación e ingresos (portal) | E065 | Filtros por tipo de habitación o rango de fechas funcionan correctamente |
-| F014 | Reporte de ocupación e ingresos (portal) | E066 | Exportación genera reporte profesional en PDF con branding del hotel |
-| F015 | Gestión de políticas y términos (portal) | E067 | Hotel crea nueva política de cancelación con reglas específicas |
-| F015 | Gestión de políticas y términos (portal) | E068 | Modificación de política se aplica solo a reservas futuras |
-| F015 | Gestión de políticas y términos (portal) | E069 | Términos y condiciones se actualizan y viajeros ven versión vigente |
-| F015 | Gestión de políticas y términos (portal) | E070 | Requisitos especiales (depósito, documentación) se configuran por propiedad |
-| F015 | Gestión de políticas y términos (portal) | E071 | Sistema valida que políticas cumplan con regulaciones locales |
-| F016 | Visualización de feedback clientes (portal) | E072 | Hotel visualiza todas las reseñas y ratings recibidos |
-| F016 | Visualización de feedback clientes (portal) | E073 | Filtros por calificación o fecha funcionan correctamente |
-| F016 | Visualización de feedback clientes (portal) | E074 | Sistema calcula y muestra rating promedio actualizado |
-| F016 | Visualización de feedback clientes (portal) | E075 | Hotel puede responder a reseñas y respuesta se publica |
-| F016 | Visualización de feedback clientes (portal) | E076 | Métricas de satisfacción se visualizan en gráficos de tendencia |
-| F017 | Gestión de comisiones y facturación (portal) | E077 | Sistema calcula comisiones correctamente según porcentaje configurado |
-| F017 | Gestión de comisiones y facturación (portal) | E078 | Factura se genera automáticamente con todos los detalles de transacciones |
-| F017 | Gestión de comisiones y facturación (portal) | E079 | Reporte de comisiones pendientes muestra montos adeudados a agencias |
-| F017 | Gestión de comisiones y facturación (portal) | E080 | Reconciliación de pagos actualiza estados de facturas correctamente |
-| F017 | Gestión de comisiones y facturación (portal) | E081 | Exportación de facturas en formato requerido por regulaciones fiscales locales |
+| ID | Funcionalidad | Escenario de Prueba |
+|---|---|---|
+| E001 | F001 - Autenticación de usuarios (web) | Registro exitoso de nuevo usuario con datos válidos (email, contraseña segura, datos personales completos) |
+| E002 | F001 - Autenticación de usuarios (web) | Login exitoso con credenciales válidas y verificación de sesión activa |
+| E003 | F001 - Autenticación de usuarios (web) | Rechazo de registro con email duplicado o contraseña que no cumple políticas de seguridad |
+| E004 | F002 - Búsqueda de hospedajes (web) | Búsqueda exitosa filtrando por ubicación, fechas y capacidad con resultados relevantes |
+| E005 | F002 - Búsqueda de hospedajes (web) | Aplicación de filtros combinados (precio, amenidades, calificación) y ordenamiento de resultados |
+| E006 | F002 - Búsqueda de hospedajes (web) | Búsqueda sin resultados disponibles para criterios muy restrictivos |
+| E007 | F002 - Búsqueda de hospedajes (web) | Modificación dinámica de filtros y actualización inmediata de resultados sin recargar página |
+| E008 | F003 - Consulta de reservas de usuario (web) | Visualización correcta de listado de reservas futuras con información completa |
+| E009 | F003 - Consulta de reservas de usuario (web) | Consulta de historial de reservas pasadas con detalles y estados finales |
+| E010 | F003 - Consulta de reservas de usuario (web) | Filtrado de reservas por estado (confirmadas, canceladas, completadas) |
+| E011 | F004 - Visualización de detalles de propiedad (web) | Visualización completa de información de propiedad (fotos, descripción, amenidades, ubicación) |
+| E012 | F004 - Visualización de detalles de propiedad (web) | Carga correcta de galería de imágenes con navegación entre fotos |
+| E013 | F004 - Visualización de detalles de propiedad (web) | Visualización de calendario de disponibilidad en tiempo real |
+| E014 | F004 - Visualización de detalles de propiedad (web) | Consulta de políticas de cancelación y reglas de la propiedad |
+| E015 | F005 - Carrito provisional con hold temporal (web) | Creación exitosa de hold temporal de 15 minutos sobre habitación disponible |
+| E016 | F005 - Carrito provisional con hold temporal (web) | Liberación automática de inventario al expirar el tiempo de hold sin completar pago |
+| E017 | F005 - Carrito provisional con hold temporal (web) | Visualización de contador regresivo durante el período de hold activo |
+| E018 | F005 - Carrito provisional con hold temporal (web) | Prevención de doble reserva sobre la misma habitación durante hold activo |
+| E019 | F006 - Cálculo automático de tarifa total (web) | Cálculo correcto de tarifa base multiplicada por número de noches |
+| E020 | F006 - Cálculo automático de tarifa total (web) | Aplicación correcta de impuestos según legislación local |
+| E021 | F006 - Cálculo automático de tarifa total (web) | Aplicación de descuentos promocionales y validación de cupones |
+| E022 | F006 - Cálculo automático de tarifa total (web) | Actualización dinámica del total al modificar fechas o número de huéspedes |
+| E023 | F007 - Confirmación de reserva por mail (web) | Envío exitoso de email de confirmación inmediatamente después de completar pago |
+| E024 | F007 - Confirmación de reserva por mail (web) | Verificación de contenido completo del email (datos de reserva, propiedad, fechas, total pagado) |
+| E025 | F007 - Confirmación de reserva por mail (web) | Inclusión de código de confirmación único y enlaces útiles en el email |
+| E026 | F008 - Integración con proveedor de pagos (web) | Procesamiento exitoso de pago con tarjeta de crédito válida |
+| E027 | F008 - Integración con proveedor de pagos (web) | Rechazo de transacción con tarjeta inválida o sin fondos |
+| E028 | F008 - Integración con proveedor de pagos (web) | Manejo de timeout en comunicación con proveedor de pagos |
+| E029 | F008 - Integración con proveedor de pagos (web) | Validación de cumplimiento PCI-DSS (no almacenamiento de datos sensibles) |
+| E030 | F009 - Cancelación con reembolso automático (web) | Cancelación exitosa dentro del período permitido con reembolso del 100% |
+| E031 | F009 - Cancelación con reembolso automático (web) | Aplicación correcta de penalización según política de cancelación del hotel |
+| E032 | F009 - Cancelación con reembolso automático (web) | Procesamiento automático de reembolso al método de pago original |
+| E033 | F009 - Cancelación con reembolso automático (web) | Rechazo de cancelación fuera del período permitido según políticas |
+| E034 | F010 - Autenticación de usuarios en el portal (portal) | Login exitoso de hotel con credenciales válidas y acceso al dashboard |
+| E035 | F010 - Autenticación de usuarios en el portal (portal) | Recuperación de contraseña mediante email verificado |
+| E036 | F010 - Autenticación de usuarios en el portal (portal) | Validación de permisos según rol de usuario del hotel (administrador vs empleado) |
+| E037 | F010 - Autenticación de usuarios en el portal (portal) | Cierre automático de sesión por inactividad prolongada |
+| E038 | F011 - Dashboard ejecutivo de reservas (portal) | Visualización de métricas clave (ocupación, ingresos, reservas pendientes) en tiempo real |
+| E039 | F011 - Dashboard ejecutivo de reservas (portal) | Actualización automática de datos al confirmar o rechazar reservas |
+| E040 | F011 - Dashboard ejecutivo de reservas (portal) | Filtrado de información por rango de fechas personalizado |
+| E041 | F012 - Reporte de ingresos por mes (portal) | Generación correcta de reporte mensual con totales y desglose por día |
+| E042 | F012 - Reporte de ingresos por mes (portal) | Visualización de gráficos de tendencias de ingresos |
+| E043 | F012 - Reporte de ingresos por mes (portal) | Comparación de ingresos entre diferentes períodos (mes actual vs anterior) |
+| E044 | F012 - Reporte de ingresos por mes (portal) | Descarga de reporte en múltiples formatos (PDF, Excel, CSV) |
+| E045 | F013 - Gestión de tarifas (portal) | Creación exitosa de nueva tarifa con precio base y condiciones |
+| E046 | F013 - Gestión de tarifas (portal) | Modificación de tarifas existentes con aplicación inmediata o programada |
+| E047 | F013 - Gestión de tarifas (portal) | Aplicación de descuentos por temporada o promociones especiales |
+| E048 | F014 - Detalle de reserva con confirmación o rechazo (portal) | Visualización completa de detalles de reserva pendiente de confirmación |
+| E049 | F014 - Detalle de reserva con confirmación o rechazo (portal) | Confirmación exitosa de reserva con notificación automática al cliente |
+| E050 | F014 - Detalle de reserva con confirmación o rechazo (portal) | Rechazo de reserva con motivo y reembolso automático al cliente |
+| E051 | F014 - Detalle de reserva con confirmación o rechazo (portal) | Historial de acciones sobre la reserva (quién y cuándo confirmó/rechazó) |
+| E052 | F015 - Autenticación de usuarios móvil (móvil) | Login exitoso en app móvil con credenciales válidas |
+| E053 | F015 - Autenticación de usuarios móvil (móvil) | Mantenimiento de sesión activa entre cierres de app |
+| E054 | F015 - Autenticación de usuarios móvil (móvil) | Sincronización de sesión entre app móvil y web |
+| E055 | F016 - Búsqueda de hospedaje (móvil) | Búsqueda con filtros básicos (ubicación, fechas) con resultados optimizados para móvil |
+| E056 | F016 - Búsqueda de hospedaje (móvil) | Uso de geolocalización para búsqueda de hospedajes cercanos |
+| E057 | F017 - Gestión de reservas desde móvil (móvil) | Creación de nueva reserva completa desde app móvil |
+| E058 | F017 - Gestión de reservas desde móvil (móvil) | Consulta de reservas activas con información actualizada |
+| E059 | F017 - Gestión de reservas desde móvil (móvil) | Modificación de fechas de reserva existente con recálculo de tarifa |
+| E060 | F017 - Gestión de reservas desde móvil (móvil) | Cancelación de reserva desde app con confirmación inmediata |
+| E061 | F018 - Check-in con código QR (móvil) | Generación exitosa de código QR único para reserva confirmada |
+| E062 | F018 - Check-in con código QR (móvil) | Escaneo y validación exitosa de código QR en el establecimiento |
+| E063 | F018 - Check-in con código QR (móvil) | Check-in mediante botón en app sin código QR |
+| E064 | F018 - Check-in con código QR (móvil) | Rechazo de check-in con código QR expirado o ya utilizado |
+| E065 | F019 - Notificaciones push inteligentes (móvil) | Recepción de notificación push al confirmar reserva |
+| E066 | F019 - Notificaciones push inteligentes (móvil) | Alerta push ante cambio de estado de reserva (confirmada, cancelada) |
+| E067 | F019 - Notificaciones push inteligentes (móvil) | Recordatorio push 24 horas antes del check-in |
+| E068 | F019 - Notificaciones push inteligentes (móvil) | Configuración de preferencias de notificaciones por el usuario |
+| E069 | F020 - Conversión automática multi-moneda (web) | Detección automática de ubicación del usuario y conversión a moneda local |
+| E070 | F020 - Conversión automática multi-moneda (web) | Selección manual de moneda preferida con conversión en tiempo real |
+| E071 | F020 - Conversión automática multi-moneda (web) | Actualización de tipos de cambio con frecuencia apropiada |
+| E072 | F020 - Conversión automática multi-moneda (web) | Mantenimiento de moneda seleccionada durante todo el proceso de reserva |
+| E073 | F021 - Visualización integrada de feedback de clientes (portal) | Visualización de todas las reseñas y calificaciones de una propiedad |
+| E074 | F021 - Visualización integrada de feedback de clientes (portal) | Filtrado de comentarios por calificación o fecha |
+| E075 | F021 - Visualización integrada de feedback de clientes (portal) | Cálculo correcto de calificación promedio global |
+| E076 | F021 - Visualización integrada de feedback de clientes (portal) | Respuesta del hotel a comentarios de huéspedes |
+| E077 | F022 - Autoescalado automático ante incrementos súbitos del tráfico (arquitectura) | Escalado automático al detectar incremento 150 TPM a 800 TPM en tráfico en 15 minutos |
+| E078 | F022 - Autoescalado automático ante incrementos súbitos del tráfico (arquitectura) | Reducción de recursos cuando el tráfico regresa a niveles normales |
+| E079 | F023 - Mantener performance de búsqueda con crecimiento del catálogo (arquitectura) | Tiempo de respuesta menor a 800 ms con catálogo de 30.000 propiedades |
+| E080 | F023 - Mantener performance de búsqueda con crecimiento del catálogo (arquitectura) | Performance de búsqueda con filtros complejos sobre catálogo completo |
+| E081 | F023 - Mantener performance de búsqueda con crecimiento del catálogo (arquitectura) | Uso efectivo de índices y caché para consultas frecuentes |
+| E082 | F024 - Detección y bloqueo de fraude en tiempo real (arquitectura) | Detección de múltiples intentos de reserva con tarjetas diferentes desde misma IP|
+| E083 | F024 - Detección y bloqueo de fraude en tiempo real (arquitectura) | Bloqueo automático de transacciones con patrones sospechosos |
+| E084 | F025 - Control de acceso basado en roles para protección de datos (arquitectura) | Validación de permisos de acceso según rol (viajero, hotel, administrador) |
+| E085 | F025 - Control de acceso basado en roles para protección de datos (arquitectura) | Bloqueo de acceso a datos de pago para roles no autorizados |
+| E086 | F025 - Control de acceso basado en roles para protección de datos (arquitectura) | Auditoría de accesos a información sensible (logs de quién accede a qué) |
 
 ## Arquitectura
 
-## Diagrama de contexto
-![Diagrama de contexto](https://private-user-images.githubusercontent.com/178240148/543141172-f60af4da-b121-43fb-89e7-7a5991b77109.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njk4MTkyMTIsIm5iZiI6MTc2OTgxODkxMiwicGF0aCI6Ii8xNzgyNDAxNDgvNTQzMTQxMTcyLWY2MGFmNGRhLWIxMjEtNDNmYi04OWU3LTdhNTk5MWI3NzEwOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTMxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDEzMVQwMDIxNTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNmM0NmY2M2RlY2Q5YjY4ZmFjMTUwZGI5MjRlOWVmMTYwYWE3MTQ0NDBiMTFlNTkxZjhiMDkyYjIyOTE1M2E2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.lXoNiTwjqRUIMWeD_W6ogwcWp9SVfZE6qKOzlNy-qaw)
+### Diagrama de contexto
 
-## Modelo de datos
-![Modelo de datos](https://private-user-images.githubusercontent.com/178240148/543141405-08f27e92-0176-4386-9817-775f28165915.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njk4MTk0OTQsIm5iZiI6MTc2OTgxOTE5NCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQzMTQxNDA1LTA4ZjI3ZTkyLTAxNzYtNDM4Ni05ODE3LTc3NWYyODE2NTkxNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTMxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDEzMVQwMDI2MzRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iYzY2NTE2MDg0NDI1NzljNTgxNDg0OTkwYmE2YTFkZmMzNzcwMTRhZWViNzhkMjlkYzgwM2QwMDdkZjFmNmUzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.yuNriZ0Bo54_vPINks-g2rP0XSk9N-ioDvfRHdwDC7E)
-## Modelo de GUI
-Por definir cuando se llegue a la semana 4.
+### Modelo de datos
+
+### Modelo de GUI
+Por definir en semanas posteriores.
 
 # Contexto de la estrategia de pruebas
 ## Objetivos
-* Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas en la aplicación web y portal web de TravelHub, a través de pruebas de extremo a extremo automatizadas con la API de automatización escogida (Playwright) y con una estrategia de generación de datos pseudoaleatoria, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.
-* Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas en las aplicaciones móviles Android/iOS de TravelHub, a través de pruebas de extremo a extremo automatizadas con la API de automatización escogida (Detox) y con una estrategia de generación de datos pseudoaleatoria, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.
-* Asegurar que el sistema TravelHub mantiene una disponibilidad mínima del 99.95% mensual, en escenarios escogidos, mediante pruebas de monitoreo continuo con health checks automatizados cada 10 segundos, complementado con pruebas de carga sostenida que mantengan 150-200 TPM para detectar degradación gradual, memory leaks o fallos intermitentes, dentro del presupuesto disponible y durante cada sprint.
-* Imitar la capacidad de recuperación y resiliencia del sistema TravelHub mediante pruebas de picos que simulen incrementos súbitos de tráfico durante temporadas altas alcanzando hasta 800 TPM con 1000 usuarios concurrentes, pruebas de estrés que identifiquen el punto de quiebre del sistema sobrepasando su capacidad nominal, pruebas de capacidad para determinar los límites máximos de usuarios y transacciones soportadas, y pruebas de concurrencia que validen la integridad de datos bajo operaciones simultáneas, dentro del presupuesto disponible y durante cada sprint.
+* Detectar errores tempranos sobre las funcionalidades implementadas y código de pequeñas piezas individuales, en la aplicación web, portal web y aplicación móvil de TravelHub. A través de la construcción de pruebas unitarias automatizadas con Pytest (Python/Backend) y Jest (React/Frontend Web, React Native/Frontend Movil), con un cobertura igual o superior al 70% del código, con el presupuesto otorgado y durante cada sprint.
+
+* Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas en la aplicación web y portal web de TravelHub, a través de pruebas de extremo a extremo automatizadas con una API de automatización (Playwright) y con una estrategia de generación de datos pseudoaleatoria, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.
+
+* Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas en las aplicaciones móviles Android/iOS de TravelHub, a través de pruebas de extremo a extremo automatizadas con una API de automatización (Detox) y con una estrategia de generación de datos pseudoaleatoria, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.
+
+* Garantizar que la aplicación web, portal web y aplicación móvil de TravelHub cumplan con los estándares de accesibilidad WCAG 2.1 nivel AA, permitiendo que usuarios con discapacidades visuales, auditivas, motoras y cognitivas puedan completar flujos críticos (búsqueda, reserva y pago). A través de pruebas automatizadas con Axe DevTools en Playwright (Web), React Native Testing Library con queries de accesibilidad (Móvil), y validaciones manuales con lectores de pantalla (VoiceOver/TalkBack), logrando cero violaciones críticas y máximo 5 violaciones menores por página/pantalla, con el presupuesto otorgado y en el último sprint del proyecto.
+
+* Validar que la aplicación web, portal web y aplicación móvil de TravelHub funcionen correctamente en todos los idiomas soportados (español e inglés), garantizando traducciones completas, formato adecuado de fechas, monedas y números según la configuración regional, y correcta visualización de la interfaz sin truncamiento de textos. A través de pruebas automatizadas con Jest y react-i18next para verificar completitud de traducciones, pruebas de renderizado con snapshot testing, y validación de formatos con librerías de internacionalización (Intl API), logrando 100% de cobertura de claves de traducción y cero errores de formato, con el presupuesto otorgado y en el último sprint del proyecto.
+
+* Garantizar que la aplicación web y portal web de TravelHub cumplan con métricas de rendimiento establecidas (LCP < 2.5s, FID < 100ms, CLS < 0.1, TTFB < 600ms, Time to Interactive < 3.8s) bajo condiciones normales y de alta carga. A través de pruebas automatizadas con Lighthouse CI integrado con Playwright para métricas Core Web Vitals, con el presupuesto otorgado y en el último sprint del proyecto.
+
+* Garantizar que la aplicación móvil de TravelHub cumpla con métricas de rendimiento establecidas (tiempo de carga de pantallas < 3s, FPS ≥ 60, uso de memoria < 200MB, tiempo de respuesta de interacciones < 100ms) bajo condiciones normales de uso. A través de pruebas automatizadas con Detox para medición de tiempos de carga y respuesta y Flashlight para análisis de FPS/CPU/memoria, con el presupuesto otorgado y en el último sprint del proyecto.
+
+* Validar que la arquitectura de microservicios de TravelHub escale automáticamente bajo picos súbitos de demanda (de 150 a 800 TPM en 15 minutos) y mantenga rendimiento óptimo con crecimiento gradual del catálogo (de 1,200 a 2,500 propiedades, 10,000 a 30,000 SKUs). A través de pruebas automatizadas con JMeter simulando escenarios de spike testing (incremento de 150 a 800 TPM con ramp-up de 15 minutos) y capacity testing (búsquedas sobre catálogos de 10K, 20K y 30K SKUs), validando que el auto-escalamiento horizontal ocurra en menos de 3 minutos sin rechazar peticiones (tasa de error < 0.1%), que los tiempos de respuesta no se degraden (p95 < 500ms para reservas/pagos durante spike), y que las búsquedas mantengan p95 < 800ms independientemente del tamaño del catálogo, con el presupuesto otorgado y ejecutándose en el último sprint del proyecto.
+
+* Validar que los mecanismos de seguridad de TravelHub detecten y mitiguen amenazas en tiempo real, incluyendo detección de fraude en pagos y control de acceso basado en roles (RBAC) con cumplimiento PCI-DSS, GDPR y LGPD. A través de pruebas automatizadas con  scripts personalizados en Python/JMeter simulando patrones de ataque (15 intentos de pago fraudulento en 2 minutos desde misma IP, accesos no autorizados a datos inter-regionales), y validación de respuestas del sistema de detección de anomalías, verificando que el bloqueo de IP ocurra en menos de 2 segundos desde el segundo intento sospechoso, que el rechazo RBAC sea inmediato (< 100ms), que se generen alertas automáticas, y que todos los eventos queden registrados en logs de auditoría con timestamp/usuario/IP, con el presupuesto otorgado y ejecutándose antes de cada release mayor.
 
 ## Duración de la iteración de pruebas
-La iteración de pruebas se realizará dentro de cada sprint, asignando 1 día para construcción de artefactos de pruebas (funcionales y no funcionales), 1 día para la ejecución de pruebas, junto con un reporte de estas y 1 día para la corrección de escenarios fallidos.
+Se hará una iteración de pruebas dentro de cada sprint. Para los sprints 1 y 2, se asignara 1 día para construcción de artefactos de pruebas (funcionales y no funcionales), 1 día para la ejecución de pruebas, junto con un reporte de estas y 1 día para la corrección de escenarios fallidos.
+
+Para el sprint número 3, se asignaran 2 días para la construcción de artefactos, 1 día para ejecución de pruebas, junto con un reporte de estas y 2 días para la corrección de escenarios fallidos.
 
 ## Presupuesto de pruebas
 
-* Recursos humanos: El equipo está compuesto por cuatro ingenieros automatizadores senior, cada uno con 8 horas disponibles para cada iteración, los cuales cuentan con conocimiento en realización de pruebas exploratorias manuales y automatizadas, además experiencia con pruebas automatizadas de extremo a extremo con herramientas como Playwright y Cypress, estas con diferentes estrategias de generación de datos (pool de datos a-priori, pool de datos pseudo-aleatorio y aleatorio). Además cuentan con experiencia en construcción y ejecución de pruebas de estrés, capacidad, carga, picos de estrés y concurrencia con JMeter. Los cuatro ingenieros tienen experiencia con lenguajes de programación como Javascript y Python, cuentan con conocimiento en manejo de terminales UNIX y tienen certificaciones de AWS Certified Developer - Associate, además de experiencia trabajando bajo metodologías ágiles.
+* Recursos humanos: El equipo está compuesto por cuatro ingenieros automatizadores senior, cada uno con aproximadamente 48 horas disponibles para cada iteración, los cuales cuentan con conocimiento en realización de pruebas exploratorias manuales y automatizadas, además experiencia con pruebas automatizadas de extremo a extremo con herramientas como Playwright y Cypress, estas con diferentes estrategias de generación de datos (pool de datos a-priori, pool de datos pseudo-aleatorio y aleatorio). Además cuentan con experiencia en construcción y ejecución de pruebas de estrés, capacidad, carga, picos de estrés y concurrencia con JMeter. Los cuatro ingenieros tienen experiencia con lenguajes de programación como Javascript y Python, cuentan con conocimiento en manejo de terminales UNIX y tienen certificaciones de AWS Certified Developer - Associate, además de experiencia trabajando bajo metodologías ágiles.
 Referencia: [Habilidades para el ingeniero automatizador](https://recluit.com/habilidades-para-el-ingeniero-automatizador/)
 Referencia: [Certificación - Certified Developer Associate](https://aws.amazon.com/es/certification/certified-developer-associate/)
 
@@ -150,13 +176,17 @@ Referencia: [Certificación - Certified Developer Associate](https://aws.amazon.
 
 |Objetivo|Tipo|Nivel|Técnica|
 |---|---|---|---|
-|Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas en la aplicación web y portal web de TravelHub, a través de pruebas de extremo a extremo automatizadas con la API de automatización escogida (Playwright) y con una estrategia de generación de datos pseudoaleatoria, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.|Funcionales|Sistema|APIs de automatización (Playwright)|
-|Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas en las aplicaciones móviles Android/iOS de TravelHub, a través de pruebas de extremo a extremo automatizadas con la API de automatización escogida (Detox) y con una estrategia de generación de datos pseudoaleatoria, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.|Funcionales|Sistema|APIs de Automatización (Detox)|
-|Asegurar que el sistema TravelHub mantiene una disponibilidad mínima del 99.95% mensual, en escenarios escogidos, mediante pruebas de monitoreo continuo con health checks automatizados cada 10 segundos, complementado con pruebas de carga sostenida que mantengan 150-200 TPM para detectar degradación gradual, memory leaks o fallos intermitentes, dentro del presupuesto disponible y durante cada sprint.|No funcionales|Sistema|APIs de Automatización (JMeter)|
-|Imitar la capacidad de recuperación y resiliencia del sistema TravelHub mediante pruebas de picos que simulen incrementos súbitos de tráfico durante temporadas altas alcanzando hasta 800 TPM con 1000 usuarios concurrentes, pruebas de estrés que identifiquen el punto de quiebre del sistema sobrepasando su capacidad nominal, pruebas de capacidad para determinar los límites máximos de usuarios y transacciones soportadas, y pruebas de concurrencia que validen la integridad de datos bajo operaciones simultáneas, dentro del presupuesto disponible y durante cada sprint.|No funcionales|Sistema|APIs de Automatización (JMeter)|
+|Detectar errores tempranos sobre las funcionalidades implementadas y código de pequeñas piezas individuales, en la aplicación web, portal web y aplicación móvil de TravelHub. A través de la construcción de pruebas unitarias automatizadas con Pytest (Python/Backend) y Jest (React/Frontend Web, React Native/Frontend Movil), con un cobertura igual o superior al 70% del código, con el presupuesto otorgado y durante cada sprint.|Funcionales|Unidad|APIs de automatización (Pytest y Jest)|
+|Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas en la aplicación web y portal web de TravelHub, a través de pruebas de extremo a extremo automatizadas con una API de automatización (Playwright) y con una estrategia de generación de datos pseudoaleatoria, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.|Funcionales|Sistema|APIs de automatización (Playwright)|
+| Simular el comportamiento real de un usuario en escenarios escogidos de las funcionalidades implementadas en las aplicaciones móviles Android/iOS de TravelHub, a través de pruebas de extremo a extremo automatizadas con una API de automatización (Detox) y con una estrategia de generación de datos pseudoaleatoria, con el presupuesto otorgado y durante cada sprint, aplicando una estrategia de pruebas, para validar que el sistema se comporta como es esperado.|Funcionales|Sistema|APIs de Automatización (Detox)|
+|Garantizar que la aplicación web, portal web y aplicación móvil de TravelHub cumplan con los estándares de accesibilidad WCAG 2.1 nivel AA, permitiendo que usuarios con discapacidades visuales, auditivas, motoras y cognitivas puedan completar flujos críticos (búsqueda, reserva y pago). A través de pruebas automatizadas con Axe DevTools en Playwright (Web), React Native Testing Library con queries de accesibilidad (Móvil), y validaciones manuales con lectores de pantalla (VoiceOver/TalkBack), logrando cero violaciones críticas y máximo 5 violaciones menores por página/pantalla, con el presupuesto otorgado y en el último sprint del proyecto.|Funcionales|Sistema|Manual y APIs de Automatización (Axe DevTools,Playwright)|
+|Garantizar que la aplicación web y portal web de TravelHub cumplan con métricas de rendimiento establecidas (LCP < 2.5s, FID < 100ms, CLS < 0.1, TTFB < 600ms, Time to Interactive < 3.8s) bajo condiciones normales y de alta carga. A través de pruebas automatizadas con Lighthouse CI integrado con Playwright para métricas Core Web Vitals, con el presupuesto otorgado y en el último sprint del proyecto.|No funcionales|Sistema|APIs de Automatización (Lighthouse, Playwright)|
+|Garantizar que la aplicación móvil de TravelHub cumpla con métricas de rendimiento establecidas (tiempo de carga de pantallas < 3s, FPS ≥ 60, uso de memoria < 200MB, tiempo de respuesta de interacciones < 100ms) bajo condiciones normales de uso. A través de pruebas automatizadas con Detox para medición de tiempos de carga y respuesta y Flashlight para análisis de FPS/CPU/memoria, con el presupuesto otorgado y en el último sprint del proyecto.|No funcionales|Sistema|APIs de Automatización (Detox, Flashlight)|
+|Validar que la arquitectura de microservicios de TravelHub escale automáticamente bajo picos súbitos de demanda (de 150 a 800 TPM en 15 minutos) y mantenga rendimiento óptimo con crecimiento gradual del catálogo (de 1,200 a 2,500 propiedades, 10,000 a 30,000 SKUs). A través de pruebas automatizadas con JMeter simulando escenarios de spike testing (incremento de 150 a 800 TPM con ramp-up de 15 minutos) y capacity testing (búsquedas sobre catálogos de 10K, 20K y 30K SKUs), validando que el auto-escalamiento horizontal ocurra en menos de 3 minutos sin rechazar peticiones (tasa de error < 0.1%), que los tiempos de respuesta no se degraden (p95 < 500ms para reservas/pagos durante spike), y que las búsquedas mantengan p95 < 800ms independientemente del tamaño del catálogo, con el presupuesto otorgado y ejecutándose en el último sprint del proyecto.|No funcionales|Sistema|APIs de Automatización (JMeter)|
+|Validar que los mecanismos de seguridad de TravelHub detecten y mitiguen amenazas en tiempo real, incluyendo detección de fraude en pagos y control de acceso basado en roles (RBAC) con cumplimiento PCI-DSS, GDPR y LGPD. A través de pruebas automatizadas con  scripts personalizados en Python/JMeter simulando patrones de ataque (15 intentos de pago fraudulento en 2 minutos desde misma IP, accesos no autorizados a datos inter-regionales), y validación de respuestas del sistema de detección de anomalías, verificando que el bloqueo de IP ocurra en menos de 2 segundos desde el segundo intento sospechoso, que el rechazo RBAC sea inmediato (< 100ms), que se generen alertas automáticas, y que todos los eventos queden registrados en logs de auditoría con timestamp/usuario/IP, con el presupuesto otorgado y ejecutándose antes de cada release mayor.|No funcionales|Sistema|Manual y APIs de Automatización (JMeter)|
 
 ## Distribución del esfuerzo
-<img width="1185" height="573" alt="Screenshot 2026-01-29 at 6 16 02 PM" src="https://github.com/user-attachments/assets/96721008-0a12-4e66-a032-641443363591" />
+
 
 
 
