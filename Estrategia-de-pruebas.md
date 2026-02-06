@@ -187,7 +187,8 @@ Referencia: [Certificación - Certified Developer Associate](https://aws.amazon.
 |Validar que los mecanismos de seguridad de TravelHub detecten y mitiguen amenazas en tiempo real, incluyendo detección de fraude en pagos y control de acceso basado en roles (RBAC) con cumplimiento PCI-DSS, GDPR y LGPD. A través de pruebas automatizadas con  scripts personalizados en Python/JMeter simulando patrones de ataque (15 intentos de pago fraudulento en 2 minutos desde misma IP, accesos no autorizados a datos inter-regionales), y validación de respuestas del sistema de detección de anomalías, verificando que el bloqueo de IP ocurra en menos de 2 segundos desde el segundo intento sospechoso, que el rechazo RBAC sea inmediato (< 100ms), que se generen alertas automáticas, y que todos los eventos queden registrados en logs de auditoría con timestamp/usuario/IP, con el presupuesto otorgado y ejecutándose antes de cada release mayor.|No funcionales|Sistema|Manual y APIs de Automatización (JMeter)|
 
 ## Distribución del esfuerzo
+Para ver con mayor detalle puede dirigerse a este [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/cd_suarez_uniandes_edu_co/IQCOyrixkaTYQ6fCkhv4ulJ1AaPBrZzAexxUmQAbFZv6DCc?e=S3hQ0T).
 
-
+<img width="1084" height="752" alt="Screenshot 2026-02-06 at 11 22 00 AM" src="https://github.com/user-attachments/assets/57eb06dd-557f-4e19-a46e-6d8256688ea1" />
 
 
