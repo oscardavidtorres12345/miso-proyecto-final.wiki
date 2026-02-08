@@ -88,58 +88,189 @@ Pérdida de confianza de viajeros, hoteles y agencias asociadas, deterioro de la
 
 # Descripción de esfuerzo estimado y plan de trabajo
 
-**Sprint 1: Core Services (Identity & Catalog)**
-* Implementar Identity Service (JWT, Roles) para seguridad.
-* Implementar Catalog Service + Base de datos de Lectura (Elastic/Mongo).
+Contexto de planificación
 
-**Sprint 2: Transactional Core (Inventory & Booking)**
-* Implementar Inventory Service (Lógica de cupos).
-* Implementar Booking Service (Máquina de estados de reserva y Carrito).
+El plan de trabajo se estructura bajo un enfoque iterativo e incremental, alineado a las Historias de Usuario priorizadas y a la capacidad real del equipo.
+Cada sprint tiene como objetivo entregar incrementos funcionales y demostrables, manteniendo una carga aproximada de 15–16 puntos de historia por sprint.
+La última semana se reserva exclusivamente para estabilización, pruebas integrales y preparación de la demo final, sin incorporación de nuevas funcionalidades.
 
-**Sprint 3: Pagos y Eventos**
-* Implementar Payment Service (Integración Mock de Stripe/PayPal).
-* Configurar el Message Broker para comunicación asíncrona.
+Capacidad del equipo
 
-**Frontends (Web & Mobile)**
+* Equipo: 4 ingenieros
 
-* Ensamblar las UI con los endpoints del API Gateway.
-* Implementar el flujo de "Checkout" y "Mis Reservas".
+* Dedicación individual: 24 horas/semana
 
-**Pruebas de Carga y Resiliencia**
-* Simular caída de una región (Chaos Engineering básico).
-* Verificar que el RTO < 15 min se cumpla.
+* 20 horas (lunes a viernes)
 
-**Sprint 4: Estabilización y Demo Final**
-* Congelación de código.
-* Preparación demostración final a stakeholders 
+* 4 horas (sábado, uso estratégico)
 
-**Capacidad Operativa del Equipo**
-Para la ejecución de la Fase 2, se cuenta con un equipo de 4 ingenieros con una dedicación parcial distribuida para maximizar la coincidencia en sesiones de integración.
+* Capacidad total del equipo: 96 horas-hombre por semana
 
-Disponibilidad Individual: 24 horas/semana (20 horas L-V + 4 horas Sábados).
+* Duración Fase 2: 8 semanas
 
-Capacidad del Equipo: 96 horas-hombre semanales.
+* Presupuesto total de esfuerzo: 768 horas-hombre
 
-Presupuesto Total de Esfuerzo (Fase 2): 768 horas-hombre (8 semanas).
+* Las horas de los sábados se utilizarán prioritariamente para:
 
-El uso de las horas de los sábados se reservará estratégicamente para actividades de integración de sistema y resolución de deuda técnica, minimizando bloqueos durante la semana laboral.
+1. Integración entre servicios
+
+2. Resolución de deuda técnica
+
+3. Corrección de defectos críticos con el fin de minimizar bloqueos durante la semana laboral.
+
+
+# Sprint 1 — Core Services & Seguridad
+
+* Objetivo: establecer la base de autenticación y exploración del sistema.
+* Carga estimada: ~15–16 puntos de historia
+
+### Historias de Usuario cubiertas (ejemplos):
+
+HU001 / HU010 / HU015 – Autenticación de usuarios (Web, Portal, Móvil)
+
+HU002 – Búsqueda de hospedajes
+
+HU025 – Control de acceso basado en roles
+
+### Entregables:
+
+Implementación del Identity Service:
+
+Autenticación basada en JWT
+
+Roles y permisos (RBAC)
+
+Implementación del Catalog/Search Service:
+
+Consulta de propiedades y habitaciones
+
+Base de datos de lectura optimizada (Elastic/Mongo u equivalente)
+
+Endpoints iniciales expuestos vía API Gateway
+
+Validación básica de seguridad y acceso por rol
+
+# Sprint 2 — Núcleo Transaccional (Inventario y Reservas)
+
+* Objetivo: permitir disponibilidad confiable y reservas controladas.
+* Carga estimada: ~15–16 puntos de historia
+
+### Historias de Usuario cubiertas:
+
+HU005 – Carrito provisional con hold temporal
+
+HU006 – Cálculo automático de tarifa total
+
+HU003 – Consulta de reservas
+
+HU014 – Confirmación o rechazo de reservas por hotel
+
+### Entregables:
+
+Inventory Service:
+
+Lógica de cupos y disponibilidad
+
+Integración con PMS (webhooks)
+
+Booking Service:
+
+Carrito provisional con expiración (hold)
+
+Máquina de estados de reserva
+
+Cache para holds temporales
+
+Persistencia transaccional alineada a sharding activo-activo
+
+# Sprint 3 — Pagos, Eventos y Comunicación Asíncrona
+
+* Objetivo: completar el flujo de compra y notificación end-to-end.
+* Carga estimada: ~15–16 puntos de historia
+
+### Historias de Usuario cubiertas:
+
+HU008 – Integración con proveedor de pagos
+
+HU009 – Cancelación con reembolso automático
+
+HU007 – Confirmación de reserva por email
+
+HU019 – Notificaciones push
+
+HU024 – Detección y bloqueo de fraude
+
+HU020 – Conversión automática multi-moneda
+
+### Entregables:
+
+Payment Service:
+
+Integración mock con Stripe/PayPal
+
+Idempotency keys para evitar cobros duplicados
+
+Fraud Service:
+
+Evaluación de riesgo previa a autorización
+
+FX/Currency Service:
+
+Conversión de moneda vía API externa
+
+Notification Service:
+
+Envío de emails y push notifications
+
+Configuración del Message Broker:
+
+Comunicación asíncrona entre servicios
+
+Publicación y consumo de eventos de negocio
+
+# Sprint 4 — Integración Final, Estabilización y Demo
+
+* Objetivo: asegurar que todo el sistema funcione correctamente y esté listo para stakeholders.
+* Carga estimada: solo hardening y pruebas (sin nuevas HUs)
+
+### Actividades clave:
+
+Integración completa de frontends (Web y Mobile):
+
+Flujo de checkout
+
+Consulta de “Mis Reservas”
+
+Pruebas funcionales end-to-end
+
+Pruebas de carga y resiliencia:
+
+Simulación de caída de una región (chaos engineering básico)
+
+Verificación de RTO < 15 minutos
+
+Corrección de defectos críticos
+
+Congelación de código (code freeze)
+
+Preparación y ensayo de la demo final
 
 # Modelo de contexto
-![Modelo de Contexto](https://private-user-images.githubusercontent.com/178240148/543141172-f60af4da-b121-43fb-89e7-7a5991b77109.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njk4MTkyMTIsIm5iZiI6MTc2OTgxODkxMiwicGF0aCI6Ii8xNzgyNDAxNDgvNTQzMTQxMTcyLWY2MGFmNGRhLWIxMjEtNDNmYi04OWU3LTdhNTk5MWI3NzEwOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTMxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDEzMVQwMDIxNTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNmM0NmY2M2RlY2Q5YjY4ZmFjMTUwZGI5MjRlOWVmMTYwYWE3MTQ0NDBiMTFlNTkxZjhiMDkyYjIyOTE1M2E2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.lXoNiTwjqRUIMWeD_W6ogwcWp9SVfZE6qKOzlNy-qaw)
+![Modelo de Contexto](https://private-user-images.githubusercontent.com/178240148/546675344-852236d3-7f91-4ccc-8345-b811628d52a4.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzA1Mjk2NTAsIm5iZiI6MTc3MDUyOTM1MCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQ2Njc1MzQ0LTg1MjIzNmQzLTdmOTEtNGNjYy04MzQ1LWI4MTE2MjhkNTJhNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIwOFQwNTQyMzBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iNjU2MmEyNzA1NzZhMjcwNWY3NWU4YTViY2ExNDhiNWEzYTdjMWEzMWYxZGRjMjI4YjdhMjUwYmU3NTY1YWVhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4pGeB3bhuxB0PKTB1eRNl2iuZ4eCG2hoJ_b6k60K_Aw)
 
 [Si no puede visualizar correctamente la imagen, haga clic aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQCRUAoaCvLqSawKlXphQGGqAeBkkUrPGh6yEJ1M16UyGW4?e=Zprgxo)
 
 # Modelo de dominio
-![Modelo de Dominio](https://private-user-images.githubusercontent.com/178240148/543141405-08f27e92-0176-4386-9817-775f28165915.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njk4MTk0OTQsIm5iZiI6MTc2OTgxOTE5NCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQzMTQxNDA1LTA4ZjI3ZTkyLTAxNzYtNDM4Ni05ODE3LTc3NWYyODE2NTkxNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTMxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDEzMVQwMDI2MzRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iYzY2NTE2MDg0NDI1NzljNTgxNDg0OTkwYmE2YTFkZmMzNzcwMTRhZWViNzhkMjlkYzgwM2QwMDdkZjFmNmUzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.yuNriZ0Bo54_vPINks-g2rP0XSk9N-ioDvfRHdwDC7E)
+![Modelo de Dominio](https://private-user-images.githubusercontent.com/178240148/546675295-353dcb43-eef3-4b3f-b6b6-b4c0b305b25c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzA1Mjk2NTAsIm5iZiI6MTc3MDUyOTM1MCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQ2Njc1Mjk1LTM1M2RjYjQzLWVlZjMtNGIzZi1iNmI2LWI0YzBiMzA1YjI1Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIwOFQwNTQyMzBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wYTRhOTFhZDg4OGIwNmIzYmIxNjAwZjAwNjIzYTVjMjI1N2YyN2NiNjg0ZjQwYzMzYWY0YjY1OGJlM2M3Y2I0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.rOmPKKsrs0PrFjycr1dgKp4XG1LIN60DL6ie3pj6jfs)
 
 [Si no puede visualizar correctamente la imagen, haga clic aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQA1saM1zGCRR6oEHObZ354mAWe-g6Uk2dTmUJnYuRDsBn4?e=su8rNC)
 
 # Modelo de componentes
-![Modelo de Componentes](https://private-user-images.githubusercontent.com/178240148/543142039-7b87b412-808e-4bcd-9eb4-225eb30484ee.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njk4MTk0OTQsIm5iZiI6MTc2OTgxOTE5NCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQzMTQyMDM5LTdiODdiNDEyLTgwOGUtNGJjZC05ZWI0LTIyNWViMzA0ODRlZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTMxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDEzMVQwMDI2MzRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yYTNkZTZjNjZjMTIzZmZhZDE1N2E2OTUyY2Y0YjY2M2QzNmE3Y2Q4Njk2ZDc4Y2I3MDMxNzkyNDQxODRjOTMwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.r0cqiRW8KP8MIxbIuuAKAQeMOZh_FSAZ4KJftAktQ54)
+![Modelo de Componentes](https://private-user-images.githubusercontent.com/178240148/546676878-18c59011-daed-40c9-885a-820eb1aaa8e5.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzA1Mjk2NTAsIm5iZiI6MTc3MDUyOTM1MCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQ2Njc2ODc4LTE4YzU5MDExLWRhZWQtNDBjOS04ODVhLTgyMGViMWFhYThlNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIwOFQwNTQyMzBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03ZGJmZDdjZjFlMTNlZDE5ZjAyZWQ1ODNiYjc5MmVjNzI2NTIxNDUxMDE0OWZhNGViZmM5NGY2MzVkYWYwODY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.ZIXgRkliNFtAOGBkKP_wxmHRdRnGjAKzizGxR-MRJ2k)
 
 [Si no puede visualizar correctamente la imagen, haga clic aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQCmGPABJeaUSrX70vakrZv3ARaJNN83odMf5egurp6WcAc?e=DlixBe)
 
 # Modelo de despliegue
-![Modelo de Despliegue](https://private-user-images.githubusercontent.com/178240148/543142900-0ec4210a-20bd-4c20-8ab6-741756620e19.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njk4MTk0OTQsIm5iZiI6MTc2OTgxOTE5NCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQzMTQyOTAwLTBlYzQyMTBhLTIwYmQtNGMyMC04YWI2LTc0MTc1NjYyMGUxOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTMxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDEzMVQwMDI2MzRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00ZTdjOGVjNzg3ZGM5NjZmOWI0NmJmMjQ4OWU0MTc2NDQ4NjhjZWYwYjA1MDhlMjNlZjU5MmY2ZTAxNzZlYWQ3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.HUxlY3Tg9Nk4Bzt5XmhaCVDwxWjrwmoS5g3UFoFTK8Y)
+![Modelo de Despliegue](https://private-user-images.githubusercontent.com/178240148/546702339-5dab7efb-60dd-40ac-bf52-077c2e3316aa.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzA1Mjk2NTAsIm5iZiI6MTc3MDUyOTM1MCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQ2NzAyMzM5LTVkYWI3ZWZiLTYwZGQtNDBhYy1iZjUyLTA3N2MyZTMzMTZhYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIwOFQwNTQyMzBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kYjcwODgyNTcwYjVjZjE2MzE3M2EyNzliZDQxNzhiOWQzOTNmNjMyYmNiMmY2NzdjMWY3MTU1OWNiNDlmYWQ5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9._17-V4ZzVxTBXtB-jjBpfxGV1deICMMWJ2xqusO0Fjg)
 
 [Si no puede visualizar correctamente la imagen, haga clic aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQBUO-w3L2ALTrFDruOTVXJUAawy5BAPoLs7lM2KNLvoM0U?e=xIceX8)
