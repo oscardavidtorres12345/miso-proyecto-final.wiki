@@ -11,6 +11,13 @@
 <img width="1206" height="642" alt="image" src="https://github.com/user-attachments/assets/0ec4210a-20bd-4c20-8ab6-741756620e19" />
 
 # Modelo de contexto (Semana 3)
+<img width="627" height="583" alt="image" src="https://github.com/user-attachments/assets/852236d3-7f91-4ccc-8345-b811628d52a4" />
+
 # Modelo de dominio (Semana 3)
+<img width="851" height="734" alt="image" src="https://github.com/user-attachments/assets/353dcb43-eef3-4b3f-b6b6-b4c0b305b25c" />
+
 # Modelo de componentes (Semana 3)
+<img width="1240" height="598" alt="image" src="https://github.com/user-attachments/assets/18c59011-daed-40c9-885a-820eb1aaa8e5" />
+
+
 # Modelo de despliegue (Semana 3)
