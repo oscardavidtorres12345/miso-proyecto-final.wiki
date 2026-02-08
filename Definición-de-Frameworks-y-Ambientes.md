@@ -65,7 +65,7 @@
 - **Playwright** - Framework moderno de automatización web multi-browser (Chrome, Firefox, Safari, Edge)
 
 ### 2.5 Pruebas de Rendimiento
-- **Locust** - Framework de pruebas de carga en Python con simulación de usuarios concurrentes
+- **Apache JMeter** - Herramienta en Java con simulación de usuarios concurrentes
 
 ### 2.6 Pruebas de Seguridad
 - **OWASP ZAP** - Escáner de vulnerabilidades web y pruebas de penetración
