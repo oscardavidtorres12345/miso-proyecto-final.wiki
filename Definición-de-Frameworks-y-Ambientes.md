@@ -5,7 +5,7 @@
 ### 1.1 Backend
 - **FastAPI** (Python 3.11+) - Framework web moderno y de alto rendimiento con soporte nativo para async/await
 - **SQLAlchemy** - ORM para interacción con PostgreSQL
-- **Celery** - Procesamiento asíncrono de tareas
+- **Kafka** - Mensajeria
 - **Pydantic** - Validación de datos y configuración
 
 ### 1.2 Frontend Web
@@ -117,49 +117,18 @@
 - Android Studio (Android)
 - Node.js 18+ LTS
 
-### 3.2 Ambiente de Testing/QA
+### 3.2 Ambiente en Cloud
 
 **Infraestructura:**
-- AWS ECS (Elastic Container Service)
-- RDS PostgreSQL (instancia pequeña)
-- ElastiCache Redis
-- Amazon MSK (Managed Kafka)
-
-**Características:**
-- Base de datos con datos sintéticos
-- Configuración similar a producción
-- Logs centralizados en CloudWatch
-- Monitoreo con Prometheus y Grafana
-- Ejecución automática de pruebas en CI/CD
-
-### 3.3 Ambiente de Staging
-
-**Infraestructura:**
-- AWS ECS con auto-scaling
-- RDS PostgreSQL (Multi-AZ)
-- ElastiCache Redis (cluster mode)
-- Amazon MSK
-- CloudFront para CDN
-
-**Características:**
-- Réplica exacta de producción
-- Datos anonimizados de producción
-- Pruebas de smoke tests automáticas
-- Pruebas de regresión completas
-- Performance testing con JMeter
-
-### 3.4 Ambiente de Producción
-
-**Infraestructura:**
-- Multi-región AWS (us-east-1, sa-east-1)
-- ECS con Fargate
-- RDS PostgreSQL (Multi-AZ con read replicas)
-- ElastiCache Redis (cluster mode con réplicas)
-- Amazon MSK (multi-AZ)
-- S3 para almacenamiento de assets
-- CloudFront como CDN global
-- Route53 para DNS con health checks
-- AWS WAF para protección
+- Multi-región cloud
+- Kubernetes con auto-scaling
+- PostgreSQL (RDS o Cloud SQL o equivalente, con Multi-AZ y read replicas)
+- Redis (ElastiCache, Memorystore o equivalente en cluster mode)
+- Kafka (MSK, Confluent Cloud o auto-gestionado)
+- Object Storage (S3, GCS, Azure Blob o equivalente)
+- CDN global (CloudFront, Cloud CDN, Akamai o equivalente)
+- DNS con health checks (Route53, Cloud DNS o equivalente)
+- WAF para protección
 
 **Características:**
 - Alta disponibilidad (99.95% SLA)
@@ -172,14 +141,14 @@
 - CloudWatch para logs y métricas
 - Prometheus + Grafana para métricas personalizadas
 - Jaeger para distributed tracing
-- ELK Stack (Elasticsearch, Logstash, Kibana)
+- Loki (Logs)
 - Alertas en PagerDuty/Slack
 
-### 3.5 Ambiente de Performance Testing
+### 3.3 Ambiente de Performance Testing
 
 **Infraestructura:**
-- Instancias EC2 para generadores de carga
-- Réplica de staging con capacidad reducida
+- Maquina local con Apache JMeter
+- Instancias EC2 para generadores de carga (opcional)
 
 **Características:**
 - Simulación de 100-800 usuarios concurrentes
@@ -190,10 +159,11 @@
 ## 4. Gestión de Secrets y Configuración
 
 ### 4.1 Secrets Management
-- **AWS Secrets Manager** - Credenciales de producción
-- **AWS Systems Manager Parameter Store** - Configuración de aplicación
-- **HashiCorp Vault** - Rotación automática de secrets (futuro)
-- **GitHub Secrets** - Variables para CI/CD
+- **HashiCorp Vault** - Gestión centralizada de secrets y rotación automática
+- **Kubernetes Secrets** - Secrets nativos de K8s para configuración de pods
+- **Sealed Secrets** - Encriptación de secrets en repositorios Git
+- **External Secrets Operator** - Sincronización de secrets externos con K8s
+- **GitHub Secrets** - Variables para CI/CD pipelines
 
 ## 5. Estrategia de Datos de Prueba
 
@@ -202,12 +172,7 @@
 - Scripts de seeding automatizados
 - Datos de hoteles, usuarios y reservas sintéticos
 
-### 5.2 Datos Anonimizados
-- Copia periódica de producción a staging (mensual)
-- Proceso de anonimización de emails, teléfonos, nombres
-- Eliminación completa de datos de pago
-
-### 5.3 Fixtures de Prueba
+### 5.2 Fixtures de Prueba
 - Conjuntos de datos predefinidos para casos de prueba
 - Versionados en repositorio
 - Carga automática en ambiente de testing
@@ -229,4 +194,3 @@
 - **Test Execution Time:** < 10 minutos suite completa
 - **Flaky Tests:** < 1% de tests con fallas intermitentes
 - **Test Success Rate:** > 98%
-- **Bug Escape Rate:** < 2% bugs encontrados en producción
