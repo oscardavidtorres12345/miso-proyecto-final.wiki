@@ -196,12 +196,6 @@
 - **HashiCorp Vault** - Rotación automática de secrets (futuro)
 - **GitHub Secrets** - Variables para CI/CD
 
-### 4.2 Feature Flags
-- **LaunchDarkly** o implementación custom con Redis
-- Control granular de features en producción
-- A/B testing
-- Rollout gradual de funcionalidades
-
 ## 5. Estrategia de Datos de Prueba
 
 ### 5.1 Datos Sintéticos
