@@ -21,3 +21,4 @@
 
 
 # Modelo de despliegue (Semana 3)
+<img width="957" height="759" alt="image" src="https://github.com/user-attachments/assets/5dab7efb-60dd-40ac-bf52-077c2e3316aa" />
