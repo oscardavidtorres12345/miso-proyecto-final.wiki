@@ -146,7 +146,7 @@
 - Datos anonimizados de producción
 - Pruebas de smoke tests automáticas
 - Pruebas de regresión completas
-- Performance testing con Locust
+- Performance testing con JMeter
 
 ### 3.4 Ambiente de Producción
 
@@ -178,7 +178,6 @@
 ### 3.5 Ambiente de Performance Testing
 
 **Infraestructura:**
-- Cluster de Locust distribuido
 - Instancias EC2 para generadores de carga
 - Réplica de staging con capacidad reducida
 
