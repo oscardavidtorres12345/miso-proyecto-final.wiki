@@ -29,7 +29,7 @@ Bienvenido a la Wiki del proyecto de **Transformación Digital de la Plataforma 
 | **Infraestructura** | Docker, Kubernetes, AWS, Terraform, GitHub Actions |
 | **Observabilidad** | Prometheus, Grafana, ELK Stack, Jaeger |
 | **Seguridad** | JWT, OAuth 2.0, HashiCorp Vault, TLS 1.3, AES-256 |
-| **Testing** | pytest, Jest, Playwright, Locust |
+| **Testing** | pytest, Jest, Playwright, JMeter |
 
 ---
 
