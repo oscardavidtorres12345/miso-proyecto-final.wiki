@@ -3,3 +3,11 @@
 |Proyecto|ID|Versión|Vista|Modelo|
 |---|---|---|---|---|
 |   |VF-001| 1.0 | Funcional | Componentes |
+
+## Tácticas para favorecer la **escalabilidad**
+
+## Tácticas para favorecer la **seguridad**
+
+## Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo
+
+
