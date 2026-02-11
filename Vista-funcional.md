@@ -2,7 +2,7 @@
 
 |Proyecto|ID|Versión|Vista|Modelo|
 |---|---|---|---|---|
-|   |VF-001| 1.0 | Funcional | Componentes |
+|TravelHub|VF-001| 1.0 | Funcional | Componentes |
 
 ## Tácticas para favorecer la **escalabilidad**
 
