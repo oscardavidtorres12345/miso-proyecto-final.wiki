@@ -8,6 +8,7 @@
 1. [Definición de frameworks y ambientes](./Definición-de-Frameworks-y-Ambientes)
 1. [Velocidad del equipo](./Velocidad-del-equipo)
 1. [Arquitectura](./Arquitectura)
+   1. [Historias de arquitectura](./Arquitectura-historias)
    1. [Vista funcional](./Arquitectura-vista-funcional)
    1. [Vista de despliegue](./Arquitectura-vista-despliegue)
    1. [Vista de información](./Arquitectura-vista-informacion)
