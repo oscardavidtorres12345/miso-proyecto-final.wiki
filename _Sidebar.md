@@ -13,3 +13,4 @@
    1. [Vista de despliegue](./Vista-de-despliegue)
    1. [Vista de información](./Vista-de-información)
    1. [Vista de concurrencia](./Vista-de-concurrencia)
+   1. [Diseño de experimentos](./Diseño-de-experimentos)
