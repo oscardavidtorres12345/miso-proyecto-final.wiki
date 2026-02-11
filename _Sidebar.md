@@ -7,3 +7,4 @@
 1. [Visión de arquitectura](./Visión-de-arquitectura)
 1. [Definición de frameworks y ambientes](./Definición-de-Frameworks-y-Ambientes)
 1. [Velocidad del equipo](./Velocidad-del-equipo)
+1. [Arquitectura](./Arquitectura)
