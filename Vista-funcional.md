@@ -1,6 +1,5 @@
-|Proyecto|   |
-|---|---|
-|ID|VF-001|
-|Versión|1.0|
-|Vista|Funcional|
-|Modelo|Componentes|
+# Modelo de componentes
+
+|Proyecto|ID|Versión|Vista|Modelo|
+|---|---|---|---|---|
+|   |VF-001| 1.0 | Funcional | Componentes |
