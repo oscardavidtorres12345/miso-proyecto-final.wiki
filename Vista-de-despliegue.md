@@ -1,0 +1,17 @@
+# Modelo de componentes
+
+|Proyecto|ID|Versión|Vista|Modelo|
+|---|---|---|---|---|
+|TravelHub|VF-001| 1.0 | Despliegue | Despliegue |
+
+## Tácticas para favorecer la **escalabilidad**
+* 
+* 
+
+## Tácticas para favorecer la **seguridad**
+* 
+* 
+
+## Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo
+...
+
