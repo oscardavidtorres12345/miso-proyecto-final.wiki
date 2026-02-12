@@ -23,9 +23,10 @@
 # Modelo de despliegue (Semana 3)
 <img width="957" height="759" alt="image" src="https://github.com/user-attachments/assets/5dab7efb-60dd-40ac-bf52-077c2e3316aa" />
 
-#Vista de concurrencia (Escalabilidad)
-<img width="8192" height="5880" alt="Escalabildad - Gestion de recursos" src="https://github.com/user-attachments/assets/9fe4ad81-258c-44f9-87d2-a256ed298b47" />
 
-#Vista de concurrencia (Seguridad)
-<img width="6627" height="6325" alt="Seguridad - Detección de ataques - Reacción de ataques" src="https://github.com/user-attachments/assets/2e32c589-0dd1-4f45-bd82-82738f8f7c25" />
+# Vista de concurrencia (Escalabilidad)
+<img width="957" height="759" alt="Escalabildad - Gestion de recursos" src="https://github.com/user-attachments/assets/9fe4ad81-258c-44f9-87d2-a256ed298b47" />
+
+# Vista de concurrencia (Seguridad)
+<img width="957" height="759" alt="Seguridad - Detección de ataques - Reacción de ataques" src="https://github.com/user-attachments/assets/2e32c589-0dd1-4f45-bd82-82738f8f7c25" />
 
