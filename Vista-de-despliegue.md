@@ -1,4 +1,4 @@
-# Modelo de componentes
+# Modelo de despliegue
 
 |Proyecto|ID|Versión|Vista|Modelo|
 |---|---|---|---|---|
