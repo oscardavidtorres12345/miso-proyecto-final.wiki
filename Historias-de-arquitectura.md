@@ -1,3 +1,5 @@
 Las historias de arquitectura escogidas para representar un estilo y estrategia que favorezcan la escalabilidad y seguridad son:
 
-`Por definir`
+HU022: Como gerente de marketing ejecutando campaña promocional, cuando se genera un incremento súbito de usuarios que aumenta el tráfico de 150 TPM a 800 TPM en 15 minutos, dado que el sistema opera con pico de demanda no planificado, quiero que el sistema detecte el incremento de carga y automáticamente escale horizontalmente agregando instancias de servicios de búsqueda, reserva y pagos, para aprovechar la campaña sin perder ventas por rechazo de peticiones, esto debe suceder en menos de 3 minutos sin rechazar peticiones ni degradar tiempos de respuesta.
+
+HU024: Como director de cumplimiento regulatorio, cuando un empleado de Colombia intenta acceder a datos personales de clientes de Argentina, dado que el sistema opera normalmente con políticas RBAC configuradas, quiero que el sistema valide permisos basados en roles, rechace la consulta y registre el intento con timestamp, usuario, IP y tipo de información solicitada, para cumplir con regulaciones GDPR y LGPD evitando multas y daño reputacional, esto debe suceder con rechazo inmediato (menos de 100ms) y alerta si hay 3 o más intentos en 1 hora.
