@@ -8,20 +8,6 @@
 
 Para ver la imagen con mayor detalle puede ir a este [enlace](Para ver la imagen con mayor detalle puede ir a este [enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/cd_suarez_uniandes_edu_co/IQCcWAPty3eAQIWVTrF0dmU6AVutO5CtFMSixXO7nf2_AEU?e=MMQUT2).
 
-------
-
-## Tácticas para favorecer la **escalabilidad**
-
-* Gestión de recursos (aumento de recursos)
-
-## Tácticas para favorecer la **seguridad**
-* Detección de ataques (detección de instrusión)
-* Detección de ataques (audit)
-* Reacción de ataques (revocar accesos)
-
-
-------
-
 ## Tácticas para favorecer la **escalabilidad**
 
 * Gestión de recursos (aumento de recursos)
