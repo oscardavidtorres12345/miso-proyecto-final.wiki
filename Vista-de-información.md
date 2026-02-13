@@ -6,7 +6,7 @@
 
 -------
 
-<img width="1484" height="598" alt="Information flow2 (4)" src="https://github.com/user-attachments/assets/933de435-4f16-4d5b-9ed4-28c7c4f642b2" />
+<img alt="Information flow2 (4)" src="https://github.com/user-attachments/assets/933de435-4f16-4d5b-9ed4-28c7c4f642b2" />
 
 Para ver la imagen con mayor detalle puede ir a este [enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/o_torress_uniandes_edu_co/IQCjncTz-1R_Q6T4gc5p9yRcAf3m2pgutqvqlLxTH9Ox9Q0?e=sOJTVL).
 
