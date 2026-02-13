@@ -5,17 +5,21 @@
 |TravelHub|VC-001| 1.0 | Secuencia | Concurrencia |
 
 # Escalabilidad
-![Vista de secuencia - Escalabilidad](https://private-user-images.githubusercontent.com/178240148/548981898-9fe4ad81-258c-44f9-87d2-a256ed298b47.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzA5MTg1ODcsIm5iZiI6MTc3MDkxODI4NywicGF0aCI6Ii8xNzgyNDAxNDgvNTQ4OTgxODk4LTlmZTRhZDgxLTI1OGMtNDRmOS04N2QyLWEyNTZlZDI5OGI0Ny5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjEyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIxMlQxNzQ0NDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wMjIwZThkZGViNTUxZmFlNTY1YmU5YmJmOWVkNGU1MDk0MGRhNTMyZjc0MzNkNGE4ZTI2NzNiMjE2YjUxMjRhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.aQKB8mH-7Bn0nNAdfYqqPX-3NwSP3oDWx_vyimuAEbM)
+<img alt="Escalabildad - Gestion de recursos" src="https://github.com/user-attachments/assets/8e53876a-df0e-44fa-887f-d9dff9586f60" />
+
+Si no se visualiza correctamente la imagen, puede verla [aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQDkH-kSU06RTJ42sR1mv958AQd1Tb2IQ70Ffn248p6qWgE?e=InGNS8)
 
 # Seguridad
-![Vista de secuencia - Seguridad](https://private-user-images.githubusercontent.com/178240148/548982092-2e32c589-0dd1-4f45-bd82-82738f8f7c25.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzA5MTg2ODgsIm5iZiI6MTc3MDkxODM4OCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQ4OTgyMDkyLTJlMzJjNTg5LTBkZDEtNGY0NS1iZDgyLTgyNzM4ZjhmN2MyNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjEyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIxMlQxNzQ2MjhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02ZDM0YTQ3NWZjM2EyMjg0MTVkYjU5MmM5Yjc3M2ZhZTA4YTNkNWY3YWM1NTQzMzZlMGFlZjZkYTVmNDM4YmVlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.zSsOm_zZyG8oyScu69Ck4sA6EhRbJUarSIe-M3qPunY)
+<img alt="Seguridad - Detección de ataques - Reacción de ataques" src="https://github.com/user-attachments/assets/07b89189-05ce-4dab-9eee-686b740390b8" />
 
+Si no se visualiza correctamente la imagen, puede verla [aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQDBzOizvCe-RJXrCn1MQTegAVULtNEYzLZsz5PAhUNEgrQ?e=yPol81)
 
 ## Tácticas para favorecer la **escalabilidad**
 * Gestión de recursos
 
 ## Tácticas para favorecer la **seguridad**
 * Detección de ataques (intrusión)
+* Detección de ataques (audit)
 * Reacción de ataques (revocar accesos)
 
 ## Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo
