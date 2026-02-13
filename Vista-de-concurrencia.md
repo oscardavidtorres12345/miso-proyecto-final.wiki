@@ -2,7 +2,7 @@
 
 |Proyecto|ID|Versión|Vista|Modelo|
 |---|---|---|---|---|
-|TravelHub|VF-001| 1.0 | Secuencia | Concurrencia |
+|TravelHub|VC-001| 1.0 | Secuencia | Concurrencia |
 
 # Escalabilidad
 ![Vista de secuencia - Escalabilidad](https://private-user-images.githubusercontent.com/178240148/548981898-9fe4ad81-258c-44f9-87d2-a256ed298b47.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzA5MTg1ODcsIm5iZiI6MTc3MDkxODI4NywicGF0aCI6Ii8xNzgyNDAxNDgvNTQ4OTgxODk4LTlmZTRhZDgxLTI1OGMtNDRmOS04N2QyLWEyNTZlZDI5OGI0Ny5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjEyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIxMlQxNzQ0NDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wMjIwZThkZGViNTUxZmFlNTY1YmU5YmJmOWVkNGU1MDk0MGRhNTMyZjc0MzNkNGE4ZTI2NzNiMjE2YjUxMjRhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.aQKB8mH-7Bn0nNAdfYqqPX-3NwSP3oDWx_vyimuAEbM)
@@ -19,7 +19,7 @@
 * Reacción de ataques (revocar accesos)
 
 ## Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo
-Razonamiento para el Escenario de Escalabilidad (EC001)
+Razonamiento para el Escenario de Escalabilidad (HU022)
 Orquestación de Escalado Horizontal Automático (HPA) ante picos de demanda.
 
 Para cumplir con el atributo de calidad de Escalabilidad y garantizar tiempos de respuesta bajo 800ms durante campañas de marketing (800 TPM), hemos diseñado una estrategia de Escalado Horizontal Reactivo basada en métricas soportado por un patrón de diseño de microservicios.
@@ -30,7 +30,7 @@ Elasticidad Automatizada (K8s HPA): El diagrama modela el uso del Horizontal Pod
 
 Balanceo de Carga Dinámico: Al levantar nuevas instancias en paralelo (par), el Load Balancer detecta automáticamente los nuevos endpoints saludables (Health Checks) y redistribuye el tráfico. Esto asegura que ningún nodo se sature, manteniendo la disponibilidad del 99.95% exigida, incluso durante la fase de transición.
 
-Razonamiento para el Escenario de Seguridad (EC003)
+Razonamiento para el Escenario de Seguridad (HU024)
 Detección y Mitigación de Fraude en Tiempo Real mediante Análisis de Velocidad.
 
 Para satisfacer el requisito de Seguridad y prevención de fraude sin degradar la experiencia de usuario (latencia añadida < 2s), hemos implementado un patrón de RBAC (Role Based Access Control).
