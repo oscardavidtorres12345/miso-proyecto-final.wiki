@@ -6,7 +6,7 @@
 
 ![Modelo de despliegue Proyecto 1](https://github.com/user-attachments/assets/41bf8ac1-ca1d-4952-b508-279ee8d63397)
 
-Para ver la imagen con mayor detalle puede ir a este [enlace](Para ver la imagen con mayor detalle puede ir a este [enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/cd_suarez_uniandes_edu_co/IQCcWAPty3eAQIWVTrF0dmU6AVutO5CtFMSixXO7nf2_AEU?e=MMQUT2).
+Para ver la imagen con mayor detalle puede ir a este [enlace](Para ver la imagen con mayor detalle puede ir a este [enlace](https://uniandes-my.sharepoint.com/:u:/r/personal/a_roap_uniandes_edu_co/Documents/Modelo%20de%20despliegue%20Proyecto%201.svg?csf=1&web=1&e=J4IbFf).
 
 ## Tácticas para favorecer la **escalabilidad**
 
