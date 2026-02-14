@@ -62,3 +62,69 @@
 | Daniela Suárez |Diseñar el plan de pruebas en JMeter. Configurar ráfagas de 20+ peticiones simultáneas para validar que el bloqueo ocurra exactamente en el intento 16 y medir que el tiempo de respuesta sea < 2s.| 6 horas |
 | Angie Roa | Configuración de entorno de pruebas, con Nginx - Scaffold para generación de servicios | 4 horas |
 | Todos | Pruebas para validación de experimento | 6 horas |
+
+--------------------------
+
+## Experimento: Escalabilidad (Validación de carga de 800 TPM)
+
+| Titulo del experimento  |Elasticidad y rendimiento del Payment Service bajo carga sostenida|
+|---|---|
+| Proposito del experimento  |Validar que la arquitectura de microservicios puede procesar un flujo de 800 TPM manteniendo tiempos de respuesta aceptables, activando mecanismos de auto-escalado (HPA) cuando la carga supere el umbral base.|
+| Resultados esperados |- Estabilidad del sistema a 800 TPM sin errores 5xx. -Activación automática de nuevas réplicas del Payment Service al superar el 70% de CPU/RAM. - Latencia promedio por debajo del SLA definido durante el pico de carga.|
+| Recursos requeridos  |Clúster K8s (Minikube), Logs, Redis (para gestión de sesiones/cache), JMeter.|
+| Elementos de arquitectura involucrados |API Gateway, Payment Service, HPA (Horizontal Pod Autoscaler), Cluster Autoscaler.|
+| Esfuerzo estimado |3 días de desarrollo y pruebas.|
+
+## Hipótesis de diseño
+
+|<!-- --> |<!-- --> |
+|---|---|
+| Punto de sensibilidad |Si el mecanismo de auto-escalado no aprovisiona nuevas réplicas en menos de 60 segundos ante una ráfaga de 800 TPM, o si la latencia de las transacciones excede el umbral tolerado debido a la saturación de recursos, significaría que el diseño de la arquitectura es erróneo y no cumple con la medida de respuesta de disponibilidad y eficiencia establecida.|
+| Historia de arquitectura asociada |HU022: Autoescalado automático ante incrementos súbitos de tráfico - Como gerente de marketing ejecutando campaña promocional, cuando se genera un incremento súbito de usuarios que aumenta el tráfico de 150 TPM a 800 TPM en 15 minutos, dado que el sistema opera con pico de demanda no planificado, quiero que el sistema detecte el incremento de carga y automáticamente escale horizontalmente agregando instancias de servicios de búsqueda, reserva y pagos, para aprovechar la campaña sin perder ventas por rechazo de peticiones, esto debe suceder en menos de 3 minutos sin rechazar peticiones ni degradar tiempos de respuesta.|
+| Nivel de incertidumbre |Medio. La incertidumbre reside en el "Cold Start" de las nuevas instancias de FastAPI y el tiempo de estabilización del balanceador de carga (Nginx) al distribuir tráfico hacia los nuevos pods.|
+
+## Estilos de arquitectura asociados al experimento
+| <!-- --> | <!-- --> |
+|---|---|
+| Estilo |Microservicios Sin Estado (Stateless)|
+| Atributos que favorece |Escalabilidad horizontal, Elasticidad, Tolerancia a fallos.|
+| Atributos que desfavorece |Consistencia de datos global (requiere estado externo como Redis).|
+
+## Tácticas de arquitectura asociados al experimento
+| Táctica | Descripción |
+|---|---|
+|Replicación| Uso de réplicas de pods para distribuir la carga de las 800 TPM. |
+| Auto-scaling | Configuración de HPA basada en métricas de utilización para reaccionar a la demanda.|
+
+## Componentes involucrados en el experimento
+| Componente | Propósito y comportamiento esperado | Tecnología asociada |
+|---|---|---|
+|API Gateway|Balancear las 800 TPM entre las réplicas disponibles del Payment Service.|Nginx Ingress|
+|Payment Service|Procesar pagos y reportar metadatos de la transacción al mecanismo de fraude.|Python(FastAPI)  |
+|Logs|Recolectar métricas de consumo para disparar el escalado.|K8s Metrics API|
+|Redis|Actuar como caché de lectura rápida para evitar cuellos de botella en DB.|Redis|
+
+## Conectores asociados en el experimento
+| Conector | Comportamiento deseado en el experimento | Tecnología asociada |
+|---|---|---|
+|Load Balancer|Distribución equitativa (Round Robin) de las peticiones entrantes.|K8s Service (ClusterIP)|
+|Polling/Metrics|El HPA consulta periódicamente el estado de los recursos.|HPA Controller|
+
+## Tecnologías asociadas al experimento
+| Tecnologia | Justificación |
+|---|---|
+| Lenguajes de programación |Python 3.11+|
+| Plataformas de despliegue |K8s local (Scaffold para despliegue rápido) - de ser necesario infraestructura cloud con AWS|
+| Bases de datos |Redis|
+| Herramienta de análisis |JMeter (Configurado para rampa de 0 a 800 TPM)|
+| Librerías |Marshmallow para validación de entrada|
+| Frameworks de desarrollo |FastAPI por su soporte nativo de asyncio para manejar múltiples peticiones|
+
+## Distribución de actividades
+| Integrante | Tareas a realizar | Esfuerzo estimado |
+|---|---|---|
+| Esteban Heredia  |Optimización del Payment Service para ejecución stateless y manejo de conexiones asíncronas a Redis.| 6 horas |
+| Oscar Torres  |Configuración de los manifiestos de Kubernetes (Deployment, Service) y definición de los límites de recursos (CPU/RAM).| 6 horas |
+| Daniela Suárez |Configuración del escenario de carga en JMeter (Stepping Thread Group) para alcanzar las 800 TPM gradualmente.| 6 horas |
+| Angie Roa | Implementación y calibración del Horizontal Pod Autoscaler (HPA) y monitoreo con Dashboard local. | 4 horas |
+| Todos | Ejecución de la prueba de carga, análisis de cuellos de botella y validación de resultados. | 6 horas |
