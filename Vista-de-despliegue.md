@@ -2,11 +2,11 @@
 
 |Proyecto|ID|Versión|Vista|Modelo|
 |---|---|---|---|---|
-|TravelHub|VD-001| 1.0 | Despliegue | Despliegue |
+|TravelHub|VD-001| 2.0 | Despliegue | Despliegue |
 
-![Modelo de despliegue Proyecto 1](https://github.com/user-attachments/assets/fdb9e1cc-ae21-4991-bce3-86bbf1b8bfd3)
+![Modelo de despliegue](https://github.com/user-attachments/assets/4e989546-b266-49eb-9c26-37087c77ed14)
 
-Para ver la imagen con mayor detalle puede ir a este [enlace](Para ver la imagen con mayor detalle puede ir a este [enlace](https://uniandes-my.sharepoint.com/:u:/r/personal/a_roap_uniandes_edu_co/Documents/Modelo%20de%20despliegue%20Proyecto%201.svg?csf=1&web=1&e=sGPmTs).
+Para ver la imagen con mayor detalle puede ir a este [enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/cd_suarez_uniandes_edu_co/IQA3-bF9eAffTYmAJDBQatcjAURvu7vKisJFBWCXGxFzZj0?e=qpRwI6).
 
 ## Tácticas para favorecer la **escalabilidad**
 
