@@ -2,12 +2,12 @@
 
 |Proyecto|ID|Versión|Vista|Modelo|
 |---|---|---|---|---|
-|TravelHub|VF-001| 1.0 | Funcional | Componentes |
+|TravelHub|VF-001| 2.0 | Funcional | Componentes |
 
 -------
-<img alt="image" src="https://github.com/user-attachments/assets/ccb22512-5536-47c2-b7d8-361270d35017" />
+![Modelo de componentes](https://github.com/user-attachments/assets/3c3b3212-eca3-4a15-a3a3-93e4bb3f2ca7)
 
-Para ver la imagen con mayor detalle puede ir a este [enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/cd_suarez_uniandes_edu_co/IQCcWAPty3eAQIWVTrF0dmU6AVutO5CtFMSixXO7nf2_AEU?e=MMQUT2).
+Para ver la imagen con mayor detalle puede ir a este [enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/cd_suarez_uniandes_edu_co/IQAZpx5btOc4Q7X5ij5pGN5xAdr7PiMxDRisv0g6LE83hdY?e=ZGsHIa).
 
 ------
 
