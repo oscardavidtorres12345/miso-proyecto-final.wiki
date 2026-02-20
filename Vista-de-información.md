@@ -1,4 +1,4 @@
-# Modelo de Información
+## Modelo de Información
 
 |Proyecto|ID|Versión|Vista|Modelo|
 |---|---|---|---|---|
@@ -9,6 +9,20 @@
 ![Information flow2](https://github.com/user-attachments/assets/107eadd1-cf90-468e-83a8-81c884abd955)
 
 Para ver la imagen con mayor detalle puede ir a este [enlace](https://uniandes-my.sharepoint.com/:i:/g/personal/o_torress_uniandes_edu_co/IQCjncTz-1R_Q6T4gc5p9yRcAf3m2pgutqvqlLxTH9Ox9Q0?e=sOJTVL).
+
+------
+
+## Modelo de Dominio
+
+|Proyecto|ID|Versión|Vista|Modelo|
+|---|---|---|---|---|
+|TravelHub|VI-002| 1.0 | Información | Dominio |
+
+-------
+
+<img width="851" height="734" alt="Modelo de dominio" src="https://github.com/user-attachments/assets/98419ed0-4cb3-4571-9810-e204be86d4f3" />
+
+Para ver la imagen con mayor detalle puede ir a este [enlace]().
 
 ------
 
