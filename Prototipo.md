@@ -1,0 +1,1 @@
+Avance prototipo de diseño en [Figma](https://www.figma.com/design/PeFW91wN2VZeqB8C2oHHK5/Proto-web?node-id=0-1&t=8gtvVflxfzTkNod2-1)
