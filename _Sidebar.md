@@ -14,4 +14,5 @@
    1. [Vista de información](./Vista-de-información)
    1. [Vista de concurrencia](./Vista-de-concurrencia)
    1. [Diseño de experimentos](./Diseño-de-experimentos)
+   1. [Análisis experimentos](./Analisis-de-experimentos)
 10. [Prototipo de diseño](./Prototipo)
