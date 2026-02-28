@@ -107,11 +107,11 @@ Validar que la arquitectura:
 
 ### 2.2 Resultados de la prueba de carga
 
-* Duración: \~180 segundos\
-*   Total requests: 4802\
-*   TPM real alcanzado: 1598 TPM\
-*   Requests aprobadas: 4802\
-*   Rechazadas: 0\
+* Duración: ~180 segundos
+*   Total requests: 4802
+*   TPM real alcanzado: 1598 TPM
+*   Requests aprobadas: 4802
+*   Rechazadas: 0
 *   Errores: 0
 
 
@@ -126,7 +126,7 @@ Esto representa:
 
 ### 2.3 Estado del Autoescalado
 
-*   Réplicas actuales: 2\
+*   Réplicas actuales: 2
 *   Réplicas deseadas: 2
 
 El sistema soportó 1598 TPM sin requerir escalamiento adicional.
