@@ -60,9 +60,7 @@ real.
 <!-- Evidencia del clúster en AWS mostrando pods activos -->
 ```
 
-![Infraestructura](<img width="3024" height="1828" alt="EKS" src="https://github.com/user-attachments/assets/8051648a-1845-41d7-be6a-ffad4a37f508" />)
-
-![alt](<img width="3024" height="1828" alt="EKS" src="https://github.com/user-attachments/assets/3cd62e08-a03f-4939-bad3-e0e9f2055174" />)
+![Infraestructura](https://github.com/user-attachments/assets/b942322d-8942-4366-9096-bcd89eec343b)
 
 Durante el escenario **EC003 -- Bloqueo de IP Fraudulenta**, se ejecutó
 una secuencia de solicitudes al endpoint `/pay` desde una misma fuente
@@ -86,7 +84,7 @@ de fraude aún no ha sido alcanzado.
 ```
 
 ![Respuestas aprobadas antes del
-bloqueo](<img alt="Screenshot 2026-03-05 at 11 27 31 PM" src="https://github.com/user-attachments/assets/adde190e-c169-4fbe-8853-7f127bd59795" />)
+bloqueo](https://github.com/user-attachments/assets/adde190e-c169-4fbe-8853-7f127bd59795)
 
 Posteriormente, cuando el número de intentos supera el umbral
 configurado, el sistema comienza a rechazar nuevas solicitudes con el
@@ -105,7 +103,7 @@ patrón anómalo y activa la restricción correspondiente.
 ```{=html}
 <!-- Evidencia de solicitudes bloqueadas -->
 ```
-![Bloqueo de solicitudes por fraude](<img width="2404" height="1562" alt="Screenshot 2026-03-05 at 11 27 41 PM" src="https://github.com/user-attachments/assets/45218792-e553-456b-9e69-f8c5e13a7b3f" />)
+![Bloqueo de solicitudes por fraude](https://github.com/user-attachments/assets/45218792-e553-456b-9e69-f8c5e13a7b3f)
 
 En el panel de resultados de JMeter se observa además que las
 solicitudes posteriores al umbral aparecen marcadas como errores
@@ -119,7 +117,7 @@ comportamiento de aprobación a bloqueo.
 <!-- Evidencia de múltiples solicitudes bloqueadas -->
 ```
 ![Resultados de solicitudes bloqueadas en
-JMeter](./imagenes/lista_bloqueos.png)
+JMeter](https://github.com/user-attachments/assets/81c13db5-6d1e-4b86-9a10-2b9e7e7e479a)
 
 ------------------------------------------------------------------------
 
@@ -191,7 +189,7 @@ superando ampliamente el objetivo del experimento.
 ```{=html}
 <!-- Evidencia del Summary Report de JMeter -->
 ```
-![Resultados de carga en JMeter](./imagenes/jmeter_summary.png)
+![Resultados de carga en JMeter](https://github.com/user-attachments/assets/ba55402a-f20d-4184-babc-1e01d6ff6956)
 
 El `Aggregate Report` confirma además la estabilidad de las métricas de
 latencia incluso en percentiles altos:
@@ -209,7 +207,7 @@ se mantienen dentro de tiempos de respuesta aceptables.
 ```{=html}
 <!-- Evidencia del Aggregate Report -->
 ```
-![Reporte agregado de métricas](./imagenes/jmeter_aggregate.png)
+![Reporte agregado de métricas](https://github.com/user-attachments/assets/a63a6f61-f813-43d8-8d54-1a9a581001ad)
 
 ------------------------------------------------------------------------
 
