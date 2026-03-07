@@ -30,12 +30,12 @@ Validar que el mecanismo de fraude:
 
 **Componentes involucrados**
 
-  Componente                    Rol
-  ----------------------------- -----------------------------------------
-  API Gateway (Nginx Ingress)   Punto de entrada y bloqueo
-  Payment Service (FastAPI)     Procesamiento de pagos
-  Fraud Engine (FastAPI)        Detección de patrón anómalo
-  Redis                         Contador por IP con TTL de 120 segundos
+  |Componente                   | Rol|
+  |----------------------------- |-----------------------------------------|
+  |API Gateway (Nginx Ingress)  |Punto de entrada y bloqueo|
+  |Payment Service (FastAPI)    |Procesamiento de pagos|
+  |Fraud Engine (FastAPI)       |Detección de patrón anómalo|
+  |Redis                        |Contador por IP con TTL de 120 segundos|
 
 ------------------------------------------------------------------------
 
@@ -53,12 +53,8 @@ se encuentran distribuidas en nodos distintos del clúster, lo que
 confirma que la prueba se ejecutó sobre una infraestructura distribuida
 real.
 
-```{=html}
 <!-- Imagen 1 -->
-```
-```{=html}
 <!-- Evidencia del clúster en AWS mostrando pods activos -->
-```
 
 ![Infraestructura](https://github.com/user-attachments/assets/b942322d-8942-4366-9096-bcd89eec343b)
 
@@ -76,12 +72,8 @@ respuestas exitosas del sistema:
 Esto confirma que el sistema acepta las transacciones cuando el umbral
 de fraude aún no ha sido alcanzado.
 
-```{=html}
 <!-- Imagen 2 -->
-```
-```{=html}
 <!-- Evidencia de respuestas exitosas antes del bloqueo -->
-```
 
 ![Respuestas aprobadas antes del
 bloqueo](https://github.com/user-attachments/assets/adde190e-c169-4fbe-8853-7f127bd59795)
@@ -97,12 +89,9 @@ mensaje:
 Este comportamiento demuestra que el mecanismo de fraude identifica el
 patrón anómalo y activa la restricción correspondiente.
 
-```{=html}
 <!-- Imagen 3 -->
-```
-```{=html}
 <!-- Evidencia de solicitudes bloqueadas -->
-```
+
 ![Bloqueo de solicitudes por fraude](https://github.com/user-attachments/assets/45218792-e553-456b-9e69-f8c5e13a7b3f)
 
 En el panel de resultados de JMeter se observa además que las
@@ -110,12 +99,9 @@ solicitudes posteriores al umbral aparecen marcadas como errores
 controlados (rechazos), evidenciando que el sistema cambia el
 comportamiento de aprobación a bloqueo.
 
-```{=html}
 <!-- Imagen 4 -->
-```
-```{=html}
 <!-- Evidencia de múltiples solicitudes bloqueadas -->
-```
+
 ![Resultados de solicitudes bloqueadas en
 JMeter](https://github.com/user-attachments/assets/81c13db5-6d1e-4b86-9a10-2b9e7e7e479a)
 
@@ -183,12 +169,10 @@ Los resultados obtenidos en el `Summary Report` muestran:
 Esto equivale aproximadamente a **1512 transacciones por minuto**,
 superando ampliamente el objetivo del experimento.
 
-```{=html}
+
 <!-- Imagen 5 -->
-```
-```{=html}
 <!-- Evidencia del Summary Report de JMeter -->
-```
+
 ![Resultados de carga en JMeter](https://github.com/user-attachments/assets/ba55402a-f20d-4184-babc-1e01d6ff6956)
 
 El `Aggregate Report` confirma además la estabilidad de las métricas de
@@ -201,12 +185,10 @@ latencia incluso en percentiles altos:
 Estos valores indican que incluso bajo carga sostenida las solicitudes
 se mantienen dentro de tiempos de respuesta aceptables.
 
-```{=html}
+
 <!-- Imagen 6 -->
-```
-```{=html}
 <!-- Evidencia del Aggregate Report -->
-```
+
 ![Reporte agregado de métricas](https://github.com/user-attachments/assets/a63a6f61-f813-43d8-8d54-1a9a581001ad)
 
 ------------------------------------------------------------------------
