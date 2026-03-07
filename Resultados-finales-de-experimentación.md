@@ -59,10 +59,10 @@ real.
 ```{=html}
 <!-- Evidencia del clúster en AWS mostrando pods activos -->
 ```
-![alt](<img width="3024" height="1828" alt="Screenshot 2026-03-05 at 11 17 36 PM" src="https://github.com/user-attachments/assets/257882eb-512b-48c4-ad6c-835274eafeed" />)
 
-![Infraestructura desplegada en AWS
-EKS](<img width="3024" height="1828" alt="Screenshot 2026-03-05 at 11 17 36 PM" src="https://github.com/user-attachments/assets/257882eb-512b-48c4-ad6c-835274eafeed" />)
+![Infraestructura](<img width="3024" height="1828" alt="EKS" src="https://github.com/user-attachments/assets/8051648a-1845-41d7-be6a-ffad4a37f508" />)
+
+![alt](<img width="3024" height="1828" alt="EKS" src="https://github.com/user-attachments/assets/3cd62e08-a03f-4939-bad3-e0e9f2055174" />)
 
 Durante el escenario **EC003 -- Bloqueo de IP Fraudulenta**, se ejecutó
 una secuencia de solicitudes al endpoint `/pay` desde una misma fuente
