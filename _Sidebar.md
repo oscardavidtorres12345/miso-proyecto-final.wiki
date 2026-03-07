@@ -16,3 +16,4 @@
    1. [Diseño de experimentos](./Diseño-de-experimentos)
    1. [Análisis experimentos](./Analisis-de-experimentos)
 10. [Prototipo de diseño](./Prototipo)
+11. [Plan de trabajo Proyecto 2](./Plan-de-trabajo)
