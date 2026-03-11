@@ -239,18 +239,7 @@ Los usuarios pueden revisar sus reservas activas o pasadas.
 
 ---
 
-### 7.9 Visualización de Viajes Anteriores
-
-Los usuarios pueden consultar el historial de viajes finalizados.
-
-#### Procedimiento
-
-1. Acceder a **Mis reservas**.
-2. Seleccionar la sección **Viajes anteriores**.
-
----
-
-### 7.10 Cancelación de Reservas
+### 7.9 Cancelación de Reservas
 
 El sistema permite cancelar reservas según las políticas establecidas.
 
@@ -375,30 +364,7 @@ Los usuarios pueden consultar la información detallada del hospedaje y seleccio
 
 ---
 
-### 8.6 Carrito de Reserva
-
-Una vez seleccionada la habitación, la reserva se agrega a un carrito provisional donde el usuario puede revisar los detalles antes de confirmar la reserva.
-
-#### Funcionalidades
-
-- visualización del resumen de la reserva
-- cálculo automático de la tarifa total
-- confirmación de la reserva
-
-#### Procedimiento
-
-1. Seleccionar la habitación deseada.
-2. Agregar la reserva al carrito.
-3. Revisar los detalles de la reserva.
-4. Confirmar la reserva.
-
-<img alt="image" src="https://github.com/user-attachments/assets/530b3020-f64d-46f7-b4a6-9de05b5c8d09" />
-
-**Figura 18. Pantalla de carrito de reserva en aplicación móvil**
-
----
-
-### 8.7 Gestión de Reservas
+### 8.6 Gestión de Reservas
 
 Los usuarios pueden consultar y gestionar las reservas realizadas desde la aplicación.
 
@@ -410,11 +376,11 @@ Los usuarios pueden consultar y gestionar las reservas realizadas desde la aplic
 
 <img alt="image" src="https://github.com/user-attachments/assets/67e9312a-0004-4656-82b7-1a76d19a53ac" />
 
-**Figura 19. Pantalla de gestión de reservas en aplicación móvil**
+**Figura 18. Pantalla de gestión de reservas en aplicación móvil**
 
 ---
 
-### 8.8 Cancelación de Reservas
+### 8.7 Cancelación de Reservas
 
 Los usuarios pueden cancelar una reserva directamente desde la aplicación, de acuerdo con las políticas de cancelación establecidas.
 
@@ -429,11 +395,11 @@ Si corresponde, el sistema procesará el reembolso automáticamente.
 
 <img alt="image" src="https://github.com/user-attachments/assets/9a0e66a8-f05e-4efe-a9ea-813fcac9c4c1" />
 
-**Figura 20. Pantalla de cancelación de reserva en aplicación móvil**
+**Figura 19. Pantalla de cancelación de reserva en aplicación móvil**
 
 ---
 
-### 8.9 Check-in con Código QR
+### 8.8 Check-in con Código QR
 
 TravelHub permite realizar check-in digital mediante un código QR generado desde la aplicación.
 
@@ -445,11 +411,11 @@ TravelHub permite realizar check-in digital mediante un código QR generado desd
 
 <img alt="image" src="https://github.com/user-attachments/assets/6b6fb5c5-c512-4d53-9455-b508a2552c51" />
 
-**Figura 21. Pantalla de check-in digital**
+**Figura 20. Pantalla de check-in digital**
 
 ---
 
-### 8.10 Notificaciones Push
+### 8.9 Notificaciones Push
 
 La aplicación envía notificaciones para informar al usuario sobre eventos relacionados con su reserva.
 
@@ -461,7 +427,7 @@ Ejemplos de notificaciones:
 
 <img alt="image" src="https://github.com/user-attachments/assets/914d9e9b-ca43-4ec8-8ed0-630de1537f94" />
 
-**Figura 22. Ejemplo de notificación push**
+**Figura 21. Ejemplo de notificación push**
 
 ---
 
@@ -481,7 +447,7 @@ Ejemplos de notificaciones:
 
 <img alt="image" src="https://github.com/user-attachments/assets/0cb15d66-2535-4a21-8584-905485036777" />
 
-**Figura 23. Pantalla de autenticación del portal hotelero**
+**Figura 22. Pantalla de autenticación del portal hotelero**
 
 ---
 
@@ -499,7 +465,7 @@ El dashboard proporciona una visión general del estado de las reservas.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d3692457-3766-4701-b58b-a651ef5b6557" />
 
-**Figura 24. Dashboard de reservas**
+**Figura 23. Dashboard de reservas**
 
 ---
 
@@ -513,7 +479,7 @@ Los hoteles pueden consultar reportes mensuales del rendimiento del negocio.
 
 <img alt="image" src="https://github.com/user-attachments/assets/be317e29-bd8d-4afc-bb58-f15b97ec4cb4" />
 
-**Figura 25. Reporte de ingresos**
+**Figura 24. Reporte de ingresos**
 
 ---
 
@@ -530,11 +496,11 @@ El portal permite administrar tarifas de habitaciones.
 
 <img alt="image" src="https://github.com/user-attachments/assets/a6fc6c01-671d-41d2-ab3b-3bc79286f533" />
 
-**Figura 26. Gestión de tarifas - Tabla**
+**Figura 25. Gestión de tarifas - Tabla**
 
 <img alt="image" src="https://github.com/user-attachments/assets/cc5b7e3e-95b2-4601-be40-8e530b0c092e" />
 
-**Figura 27. Gestión de tarifas - Agregar/Editar**
+**Figura 26. Gestión de tarifas - Agregar/Editar**
 
 ---
 
@@ -544,7 +510,7 @@ El sistema permite consultar comentarios y valoraciones de los huéspedes.
 
 <img alt="image" src="https://github.com/user-attachments/assets/47b822ce-746f-4912-b2d4-c156d782c77d" />
 
-**Figura 28. Pantalla de feedback de clientes**
+**Figura 27. Pantalla de feedback de clientes**
 
 ---
 
@@ -561,7 +527,7 @@ Los administradores pueden consultar información de cada reserva o cancelar la 
 
 <img alt="image" src="https://github.com/user-attachments/assets/8daeaef1-4ee7-41c3-9ff6-e82a947f62d0" />
 
-**Figura 29. Pantalla de detalle de reserva**
+**Figura 28. Pantalla de detalle de reserva**
 
 ---
 
