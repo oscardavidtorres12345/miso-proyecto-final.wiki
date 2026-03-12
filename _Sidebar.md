@@ -18,6 +18,6 @@
 10. [Resultados finales experimentación](./Resultados-finales-de-experimentación)
 11. [Prototipo de diseño](./Prototipo)
 12. [Plan de trabajo - Proyecto II](./Plan-de-trabajo)
-13. [Documentación técnica consolidada](./Documento-final-de-arquitectura)
+13. [Documentación técnica consolidada](./Documentación-técnica-consolidada)
 14. [Guía de usuario](./Guía-de-usuario)
 15. [Lecciones aprendidas](./Lecciones-Aprendidas)
