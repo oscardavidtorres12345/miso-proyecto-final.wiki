@@ -1,4 +1,4 @@
-A continuación las historias de usuario que se trabajarán para el Sprint 1; haciendo clic en cada una de ella podrá ver su descripción, criterios de evaluación y mockups asociados.
+A continuación las historias de usuario que se trabajarán para el Sprint 1; **haciendo click** en cada una de ella podrá ver su descripción, criterios de evaluación y mockups asociados.
 
 | ID | Historia de Usuario | Puntos | Justificación Estratégica |
 | :--- | :--- | :---: | :--- |
