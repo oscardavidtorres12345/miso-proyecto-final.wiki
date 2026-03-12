@@ -20,3 +20,4 @@
 12. [Resultados finales experimentación](./Resultados-finales-de-experimentación)
 13. [Documento final de arquitectura - Proyecto 1](./Documento-final-de-arquitectura)
 14. [Guía de usuario](./Guía-de-usuario)
+15. [Lecciones aprendidas](./Lecciones-Aprendidas)
