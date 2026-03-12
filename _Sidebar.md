@@ -18,4 +18,5 @@
 10. [Prototipo de diseño](./Prototipo)
 11. [Plan de trabajo Proyecto 2](./Plan-de-trabajo)
 12. [Resultados finales experimentación](./Resultados-finales-de-experimentación)
-13. [Guía de usuario](./Guía-de-usuario)
+13. [Documento final de arquitectura - Proyecto 1](./Documento-final-de-arquitectura)
+14. [Guía de usuario](./Guía-de-usuario)
