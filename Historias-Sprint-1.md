@@ -1,3 +1,5 @@
+A continuación las historias de usuario que se trabajarán para el Sprint 1; haciendo clic en cada una de ella podrá ver su descripción, criterios de evaluación y mockups asociados.
+
 | ID | Historia de Usuario | Puntos | Justificación Estratégica |
 | :--- | :--- | :---: | :--- |
 | [**HU001**](https://misopopcorn.atlassian.net/browse/PF-50) | Autenticación de Usuarios en Web | 5 | Base funcional para todo el flujo de usuarios. |
