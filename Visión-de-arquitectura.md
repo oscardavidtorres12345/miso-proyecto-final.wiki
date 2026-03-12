@@ -261,16 +261,16 @@ Preparación y ensayo de la demo final
 [Si no puede visualizar correctamente la imagen, haga clic aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQCRUAoaCvLqSawKlXphQGGqAeBkkUrPGh6yEJ1M16UyGW4?e=Zprgxo)
 
 # Modelo de dominio
-![Modelo de Dominio]()
+![Modelo de Dominio](https://github.com/user-attachments/assets/880d6e22-b102-44e7-be2f-76704b342c4f)
 
 [Si no puede visualizar correctamente la imagen, haga clic aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQA1saM1zGCRR6oEHObZ354mAWe-g6Uk2dTmUJnYuRDsBn4?e=su8rNC)
 
 # Modelo de componentes
-![Modelo de Componentes](https://private-user-images.githubusercontent.com/178240148/546676878-18c59011-daed-40c9-885a-820eb1aaa8e5.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzA1Mjk2NTAsIm5iZiI6MTc3MDUyOTM1MCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQ2Njc2ODc4LTE4YzU5MDExLWRhZWQtNDBjOS04ODVhLTgyMGViMWFhYThlNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIwOFQwNTQyMzBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03ZGJmZDdjZjFlMTNlZDE5ZjAyZWQ1ODNiYjc5MmVjNzI2NTIxNDUxMDE0OWZhNGViZmM5NGY2MzVkYWYwODY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.ZIXgRkliNFtAOGBkKP_wxmHRdRnGjAKzizGxR-MRJ2k)
+![Modelo de Componentes](https://github.com/user-attachments/assets/7b17cc28-b383-4170-9d43-46fb6eb25011)
 
 [Si no puede visualizar correctamente la imagen, haga clic aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQCmGPABJeaUSrX70vakrZv3ARaJNN83odMf5egurp6WcAc?e=DlixBe)
 
 # Modelo de despliegue
-![Modelo de Despliegue](https://private-user-images.githubusercontent.com/178240148/546702339-5dab7efb-60dd-40ac-bf52-077c2e3316aa.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzA1Mjk2NTAsIm5iZiI6MTc3MDUyOTM1MCwicGF0aCI6Ii8xNzgyNDAxNDgvNTQ2NzAyMzM5LTVkYWI3ZWZiLTYwZGQtNDBhYy1iZjUyLTA3N2MyZTMzMTZhYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIwOFQwNTQyMzBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1kYjcwODgyNTcwYjVjZjE2MzE3M2EyNzliZDQxNzhiOWQzOTNmNjMyYmNiMmY2NzdjMWY3MTU1OWNiNDlmYWQ5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9._17-V4ZzVxTBXtB-jjBpfxGV1deICMMWJ2xqusO0Fjg)
+![Modelo de Despliegue](https://github.com/user-attachments/assets/435d3fc4-74cf-4595-877b-96a91955d49e)
 
 [Si no puede visualizar correctamente la imagen, haga clic aquí](https://uniandes-my.sharepoint.com/:i:/g/personal/e_herediar_uniandes_edu_co/IQBUO-w3L2ALTrFDruOTVXJUAawy5BAPoLs7lM2KNLvoM0U?e=xIceX8)
