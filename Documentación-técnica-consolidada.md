@@ -203,7 +203,7 @@ Diríjase a este [enlace](https://github.com/oscardavidtorres12345/miso-proyecto
 ### 1.1 Backend
 - **FastAPI** (Python 3.11+) - Framework web moderno y de alto rendimiento con soporte nativo para async/await
 - **SQLAlchemy** - ORM para interacción con PostgreSQL
-- **Kafka** - Mensajeria
+- **SQS** - Mensajeria
 - **Pydantic** - Validación de datos y configuración
 
 ### 1.2 Frontend Web
@@ -302,7 +302,6 @@ Diríjase a este [enlace](https://github.com/oscardavidtorres12345/miso-proyecto
 - Python 3.11+
 - PostgreSQL 15 (Docker)
 - Redis 7 (Docker)
-- Kafka 3.x (Docker)
 - Docker Desktop
 
 **Frontend Web:**
@@ -322,7 +321,7 @@ Diríjase a este [enlace](https://github.com/oscardavidtorres12345/miso-proyecto
 - Kubernetes con auto-scaling
 - PostgreSQL (RDS o Cloud SQL o equivalente, con Multi-AZ y read replicas)
 - Redis (ElastiCache, Memorystore o equivalente en cluster mode)
-- Kafka (MSK, Confluent Cloud o auto-gestionado)
+- SQS
 - Object Storage (S3, GCS, Azure Blob o equivalente)
 - CDN global (CloudFront, Cloud CDN, Akamai o equivalente)
 - DNS con health checks (Route53, Cloud DNS o equivalente)
