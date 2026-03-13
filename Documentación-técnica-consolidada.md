@@ -204,7 +204,7 @@ Diríjase a este [enlace](https://github.com/oscardavidtorres12345/miso-proyecto
 - **FastAPI** (Python 3.11+) - Framework web moderno y de alto rendimiento con soporte nativo para async/await
 - **SQLAlchemy** - ORM para interacción con PostgreSQL
 - **SQS** - Mensajeria
-- **Pydantic** - Validación de datos y configuración
+- **Pydantic/Marshmallow** - Validación de datos y configuración
 
 ### 1.2 Frontend Web
 - **React 18+** - Biblioteca para construcción de interfaces de usuario
