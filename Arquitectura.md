@@ -6,4 +6,4 @@ A continuación, se lista el contenido que encontrará en esta sección:
 1. [Vista de información](./Vista-de-información)
 1. [Vista de concurrencia](./Vista-de-concurrencia)
 1. [Diseño de experimentos](./Diseño-de-experimentos)
-1. [Análisis de experimentos](./Analisis-de-experimentos)
+1. [Análisis de experimentos](./Resultados-finales-de-experimentación)
