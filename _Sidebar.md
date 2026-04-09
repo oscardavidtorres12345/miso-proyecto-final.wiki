@@ -16,7 +16,7 @@
    1. [Diseño de experimentos](./Diseño-de-experimentos)
 10. [Resultados finales experimentación](./Resultados-finales-de-experimentación)
 11. [Plan de trabajo - Proyecto II](./Plan-de-trabajo)
-12. [Historias detalladas - Sprint 1](./Historias-Sprint-1)
+12. [Historias detalladas](./Historias-detalladas)
 12. [Prototipo de diseño](./Prototipo)
 13. [Documentación técnica consolidada](./Documentación-técnica-consolidada)
 14. [Guía de usuario](./Guía-de-usuario)
