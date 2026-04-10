@@ -20,4 +20,5 @@
 12. [Prototipo de diseño](./Prototipo)
 13. [Documentación técnica consolidada](./Documentación-técnica-consolidada)
 14. [Guía de usuario](./Guía-de-usuario)
-15. [Lecciones aprendidas](./Lecciones-Aprendidas)
+15. [Lecciones aprendidas - Proyecto I](./Lecciones-Aprendidas)
+16. [Retrospectivas - Proyecto II](./Retrospectivas-Proyecto-II)
