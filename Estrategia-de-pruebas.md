@@ -70,8 +70,8 @@
 | E032 | F009 - Cancelación con reembolso automático (web) | Procesamiento automático de reembolso al método de pago original |
 | E033 | F009 - Cancelación con reembolso automático (web) | Rechazo de cancelación fuera del período permitido según políticas |
 | E034 | F010 - Autenticación de usuarios en el portal (portal) | Login exitoso de hotel con credenciales válidas y acceso al dashboard |
-| E035 | F010 - Autenticación de usuarios en el portal (portal) | Recuperación de contraseña mediante email verificado |
-| E036 | F010 - Autenticación de usuarios en el portal (portal) | Validación de permisos según rol de usuario del hotel (administrador vs empleado) |
+| E035 | F010 - Autenticación de usuarios en el portal (portal) | Login fallido de hotel con credenciales invalidas |
+| E036 | F010 - Autenticación de usuarios en el portal (portal) | Validación de permisos según rol de usuario del hotel (guest vs staff) |
 | E037 | F010 - Autenticación de usuarios en el portal (portal) | Cierre automático de sesión por inactividad prolongada |
 | E038 | F011 - Dashboard ejecutivo de reservas (portal) | Visualización de métricas clave (ocupación, ingresos, reservas pendientes) en tiempo real |
 | E039 | F011 - Dashboard ejecutivo de reservas (portal) | Actualización automática de datos al confirmar o rechazar reservas |
