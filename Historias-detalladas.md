@@ -1,3 +1,20 @@
+## Sprint 3
+A continuación las historias de usuario que se trabajarán para el **Sprint 3**; **haciendo click** en cada una de ella podrá ver su descripción, criterios de evaluación y mockups asociados.
+
+| ID | Historia de Usuario | Puntos |
+| :--- | :--- | :---: |
+| [**HU015**](https://misopopcorn.atlassian.net/browse/PF-53) | Autenticación de Usuarios Móvil | 3 | 
+| [**HU016**](https://misopopcorn.atlassian.net/browse/PF-35) | Búsqueda de Hospedaje (Móvil) | 5 | 
+| [**HU017**](https://misopopcorn.atlassian.net/browse/PF-36) | Gestión de Reservas desde Móvil | 3 | 
+| [**HU018**](https://misopopcorn.atlassian.net/browse/PF-37) | Check-in con Código QR | 8 | 
+| [**HU019**](https://misopopcorn.atlassian.net/browse/PF-38) | Notificaciones Push Inteligentes | 5 | 
+| [**HU011**](https://misopopcorn.atlassian.net/browse/PF-29) | Dashboard Ejecutivo de Reservas | 5 | 
+| [**HU012**](https://misopopcorn.atlassian.net/browse/PF-30) | Reportes de Ingresos por mes | 5 | 
+| [**HU021**](https://misopopcorn.atlassian.net/browse/PF-32) | Visualización de Feedback de Clientes | 5 |
+| [**HU009**](https://misopopcorn.atlassian.net/browse/PF-25) | Cancelación con Reembolso Automático | 5 |
+| [**HU020**](https://misopopcorn.atlassian.net/browse/PF-20) | Conversión Automática Multi-Moneda | 3 |
+
+
 ## Sprint 2
 A continuación las historias de usuario que se trabajarán para el **Sprint 2**; **haciendo click** en cada una de ella podrá ver su descripción, criterios de evaluación y mockups asociados.
 
