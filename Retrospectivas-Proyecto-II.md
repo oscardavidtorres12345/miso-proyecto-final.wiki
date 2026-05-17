@@ -1,4 +1,4 @@
-# Sprint 2
+# Sprint 3
 
 ## ¿Qué salió bien en el sprint?
 Se completo con éxito el desarrollo completo de lo que se estimo, incluso se cubrió la deuda técnica que quedo del sprint pasado por el margen que estimamos desde el inicio
