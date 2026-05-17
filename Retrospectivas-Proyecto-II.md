@@ -1,6 +1,26 @@
 # Sprint 2
 
 ## ¿Qué salió bien en el sprint?
+Se completo con éxito el desarrollo completo de lo que se estimo, incluso se cubrió la deuda técnica que quedo del sprint pasado por el margen que estimamos desde el inicio
+Se logro atacar con mucho tiempo los problemas que iban saliendo durante el desarrollo, el tiempo se manejo mucho mejor 
+
+Durante la ejecución se identificaron oportunidades de mejora y se incorporaron de manera iterativa, fortaleciendo la calidad de la solución.  
+
+El equipo mantuvo una buena organización y gestión de los tiempos, lo que permitió cumplir con las actividades dentro de los plazos establecidos.  
+
+---
+
+## ¿Qué no salió bien en el sprint?
+Algunas complicaciones con el desarrollo de la aplicación nos hizo darnos cuenta de algunos problemas entre arquitecturas móviles
+
+---
+
+## ¿Conclusiones del proyecto?
+Siempre hubo buena comunicación y apoyo dentro del equipo, se manejo muy bien la distribución del trabajo logrando con éxito el desarrollo completo de lo que se había presupuestado inicialmente
+
+# Sprint 2
+
+## ¿Qué salió bien en el sprint?
 Se completaron todos los puntos de historia de usuario definidos para el sprint.  
 Se logró la correcta incorporación de clientes externos, incluyendo la pasarela de pago y el servicio de notificaciones, lo que permitió ampliar la funcionalidad del sistema y aportar mayor valor al negocio.  
 
