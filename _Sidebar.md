@@ -22,3 +22,4 @@
 14. [Guía de usuario](./Guía-de-usuario)
 15. [Lecciones aprendidas - Proyecto I](./Lecciones-Aprendidas)
 16. [Retrospectivas - Proyecto II](./Retrospectivas-Proyecto-II)
+17. [Manual de Instalación](./Manual-de-Instalación)
