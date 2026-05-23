@@ -374,7 +374,7 @@ Los usuarios pueden consultar y gestionar las reservas realizadas desde la aplic
 2. Seleccionar una reserva.
 3. Revisar la información o realizar acciones disponibles.
 
-<img alt="image" src="https://github.com/user-attachments/assets/67e9312a-0004-4656-82b7-1a76d19a53ac" />
+<img alt="image" src="https://github.com/user-attachments/assets/e2c2ce4b-96b0-47fe-acc4-fae1b4fc034f" />
 
 **Figura 18. Pantalla de gestión de reservas en aplicación móvil**
 
